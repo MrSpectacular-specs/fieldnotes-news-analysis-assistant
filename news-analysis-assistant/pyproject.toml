@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "news-analysis-assistant"
+version = "0.1.0"
+description = "News Analysis Assistant"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "sqlalchemy",
+  "alembic",
+  "pydantic-settings",
+  "httpx",
+  "trafilatura",
+  "pypdf",
+  "feedparser",
+  "python-docx",
+  "reportlab",
+  "python-multipart",
+  "pyyaml",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

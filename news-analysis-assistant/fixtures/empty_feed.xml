@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Empty Civic Feed</title>
+    <link>https://civicwire.example/empty</link>
+    <description>Synthetic empty RSS feed fixture containing zero items.</description>
+  </channel>
+</rss>

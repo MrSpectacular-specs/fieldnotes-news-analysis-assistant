@@ -1,0 +1,37 @@
+Editorial tile imagery
+
+User-provided images for the “Four useful views” cards:
+- fieldnotes-articles.png — newspaper image supplied by the user
+- fieldnotes-claims.png — fountain pen and document image supplied by the user
+- fieldnotes-events.png — press coverage image supplied by the user
+- fieldnotes-reports.png — report folder image supplied by the user
+
+- editorial-newspaper.jpg — Museums Victoria, Unsplash
+  https://unsplash.com/photos/grayscale-photo-of-women-reading-newspaper-QLezSKMJOnw
+- highlighted-research.jpg — Yen Vu, Unsplash
+  https://unsplash.com/photos/a-desk-with-papers-pens-and-a-highlighter-3Hcz2zvPqBI
+- photojournalism-event.jpg — Ufoma Ojo, Unsplash
+  https://unsplash.com/photos/a-young-man-films-an-event-with-a-professional-camera-iVFbpFJse1w
+- editorial-archive.jpg — Leiada Krözjhen, Unsplash
+  https://unsplash.com/photos/a-bookshelf-filled-with-lots-of-books-and-papers-Uc-dksnXntg
+- newspaper-detail.jpg — Claudio Schwarz, Unsplash
+  https://unsplash.com/photos/newspaper-cNJttXytzR8
+- printed-text.jpg — Annie Spratt, Unsplash
+  https://unsplash.com/photos/printed-text-page-with-serif-typeface-askpr0s66Rg
+- open-book.jpg — Konstantinos Papadopoulos, Unsplash
+  https://unsplash.com/photos/open-book-with-text-on-pages-ydoPuFX_m2s
+- archival-paper.jpg — Arturo Añez, Unsplash
+  https://unsplash.com/photos/old-books-and-papers-with-text-and-illustrations-HYTj0dDirvU
+- document-review.jpg — Olena Kholina, Unsplash
+  https://unsplash.com/photos/two-people-reviewing-documents-at-a-table-MhqUBTxQ3Hw
+
+Each photo page identifies the image as free to use under the Unsplash License.
+
+Contact section image
+
+- fieldnotes-contact-mark.jpg — cropped from the image provided in Screenshot 2026-11-27 at 10.37.57 PM.png.
+
+Overview banner image
+
+- fieldnotes-overview-newspaper.png — image provided by the user in the overview design reference.
+- fieldnotes-feather-logo.png — feather mark extracted from the user-provided logo screenshot; used as a transparent white logo overlay.

@@ -1,0 +1,1052 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fieldnotes — News Analysis Assistant</title>
+<meta name="description" content="Compare coverage, review sourced claims, and build cited reports in Fieldnotes.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fieldnotes — News Analysis Assistant">
+<meta property="og:description" content="Compare coverage, review sourced claims, and build cited reports.">
+<meta property="og:image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="./fieldnotes-mark.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZpFjm.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* latin-ext */
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 300 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZqljm0U0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 300 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZpFjm.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style data-8b-part="layers">@layer tokens, base, atoms, layout, sections, scenes;</style>
+<style data-8b-part="tokens">
+@layer tokens {
+:root {
+  --color-1: #ffffff;
+  --color-2: #0b0b0b;
+  --color-3: #f2f2f2;
+  --color-4: #6b6b6b;
+  --color-5: #8f8f8f;
+  --color-6: #d12a1e;
+  --color-8: #dadada;
+  --font-1: "Host Grotesk", "Host Grotesk Fallback", Arial, sans-serif;
+  --radius-1: 999px;
+  --shadow-1: 0 0 0 1.5px var(--color-1);
+  --shadow-2: inset 0 0 0 1px var(--color-2);
+  --shadow-3: inset 0 0 0 1px var(--color-8);
+  --space-1: clamp(16px, 2.4vw, 32px);
+  --space-2: max(var(--space-1), 31vw - 110px);
+  --space-3: max(112px, 40vw - 40px);
+  --space-4: clamp(10px, 1.1vw, 16px);
+}
+}
+</style>
+<style data-8b-part="base">
+@layer base {
+/* fallback faces */
+@font-face { font-family: "Host Grotesk Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 101.7%; ascent-override: 100.3%; descent-override: 31.5%; line-gap-override: 0%; }
+@font-face { font-family: "Host Grotesk Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 96.5%; ascent-override: 105.7%; descent-override: 33.2%; line-gap-override: 0%; }
+/* end fallback faces */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html.lenis, html.lenis body { height: auto; }
+.lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+body { margin: 0; background: var(--color-1); color: var(--color-2); font-family: var(--font-1); font-size: 15px; font-weight: 400; line-height: 1.45; letter-spacing: -0.005em; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, ol, figure, blockquote, dl, dd { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+button, input, textarea, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--color-6); outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+main { position: relative; z-index: 1; display: block; }
+}
+</style>
+<style data-8b-part="system">
+@layer atoms {
+.m-text { font-family: var(--font-1); font-size: 15px; font-weight: 400; line-height: 1.45; letter-spacing: -0.005em; text-transform: none; font-style: normal; }
+.m-text-2 { font-family: var(--font-1); font-size: clamp(34px, 6.25vw, 112px); font-weight: 500; line-height: 0.88; letter-spacing: -0.05em; text-transform: none; font-style: normal; }
+.m-text-3 { font-family: var(--font-1); font-size: 12px; font-weight: 600; line-height: 1.25; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-text-4 { font-family: var(--font-1); font-size: clamp(19px, 1.75vw, 28px); font-weight: 500; line-height: 1.12; letter-spacing: -0.025em; text-transform: none; font-style: normal; }
+.m-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 26px; border: 0; border-radius: var(--radius-1); background: var(--color-2); color: var(--color-1); font-family: var(--font-1); font-size: 15px; font-weight: 600; line-height: 1; letter-spacing: -0.01em; text-decoration: none; overflow: hidden; isolation: isolate; cursor: pointer; }
+.m-btn::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-6); transform: scaleX(0); transform-origin: 37% 50%; transition: transform 0.55s cubic-bezier(0.7, 0, 0.2, 1); }
+.m-btn__label { position: relative; }
+@media (hover: hover) { .m-btn:hover::before { transform: scaleX(1); } }
+.m-btn-3 { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 34px; padding: 0 16px; border: 0; border-radius: var(--radius-1); background: var(--color-2); color: var(--color-1); box-shadow: var(--shadow-1); font-family: var(--font-1); font-size: 13px; font-weight: 600; line-height: 1; letter-spacing: 0; overflow: hidden; isolation: isolate; cursor: pointer; }
+.m-btn-3::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-6); transform: scaleX(0); transform-origin: 37% 50%; transition: transform 0.5s cubic-bezier(0.7, 0, 0.2, 1); }
+.m-btn-3__label { position: relative; }
+@media (hover: hover) { .m-btn-3:hover::before { transform: scaleX(1); } }
+.m-link { color: var(--color-2); font-weight: 600; text-decoration: none; background-image: linear-gradient(var(--color-2), var(--color-2)), linear-gradient(var(--color-3), var(--color-3)); background-repeat: no-repeat; background-position: 0 100%, 0 100%; background-size: 100% 1px, 100% 0%; padding: 0 1px 1px; transition: background-size 0.45s cubic-bezier(0.7, 0, 0.2, 1); }
+@media (hover: hover) { .m-link:hover { background-size: 100% 1px, 100% 100%; } }
+.m-link-2 { color: var(--color-1); font-weight: 600; text-decoration: none; background-image: linear-gradient(var(--color-1), var(--color-1)), linear-gradient(var(--color-6), var(--color-6)); background-repeat: no-repeat; background-position: 0 100%, 0 100%; background-size: 100% 1px, 100% 0%; padding: 0 1px 1px; transition: background-size 0.45s cubic-bezier(0.7, 0, 0.2, 1); }
+@media (hover: hover) { .m-link-2:hover { background-size: 100% 1px, 100% 100%; } }
+.m-link-3 { color: var(--color-2); font-family: var(--font-1); font-size: clamp(34px, 5vw, 76px); font-weight: 500; line-height: 0.95; letter-spacing: -0.05em; text-transform: none; font-style: normal; text-decoration: none; background-image: linear-gradient(var(--color-2), var(--color-2)), linear-gradient(var(--color-3), var(--color-3)); background-repeat: no-repeat; background-position: 0 100%, 0 100%; background-size: 100% 2px, 100% 0%; transition: background-size 0.45s cubic-bezier(0.7, 0, 0.2, 1); }
+@media (hover: hover) { .m-link-3:hover { background-size: 100% 2px, 100% 100%; } }
+.m-icon { position: relative; display: inline-grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--color-2); border-radius: var(--radius-1); background: var(--color-1); color: var(--color-2); overflow: hidden; isolation: isolate; cursor: pointer; padding: 0; }
+.m-icon::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-2); transform: scaleX(0); transition: transform 0.45s cubic-bezier(0.7, 0, 0.2, 1); }
+.m-icon__glyph { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; transition: color 0.3s; }
+@media (hover: hover) { .m-icon:hover::before { transform: scaleX(1); } .m-icon:hover { color: var(--color-1); } }
+.m-surface { background: var(--color-3); color: var(--color-2); }
+.m-surface-2 { background: var(--color-1); color: var(--color-2); box-shadow: var(--shadow-2); }
+.m-surface-3 { background: var(--color-2); color: var(--color-1); }
+.m-photo { display: block; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.04); background: var(--color-3); }
+.m-field { display: grid; gap: 6px; }
+.m-field__label { font-family: var(--font-1); font-size: 12px; font-weight: 600; line-height: 1.25; letter-spacing: 0; }
+.m-field__input { width: 100%; padding: 8px 0 9px; border: 0; border-bottom: 1px solid var(--color-2); border-radius: 0; background: transparent; color: var(--color-2); font-family: var(--font-1); font-size: 17px; font-weight: 400; line-height: 1.3; resize: vertical; }
+.m-field__input:focus-visible { outline: 2px solid var(--color-6); outline-offset: 2px; }
+}
+</style>
+<style data-8b-part="layout">
+@layer layout {
+.l-a, .l-b { display: block; }
+.l-a { margin-left: var(--space-2); }
+.l-b { margin-left: calc(var(--space-3) + var(--space-4)); }
+.l-left { display: inline-block; width: calc(var(--space-3) - var(--space-4)); margin-right: calc(var(--space-4) * 2); text-align: right; }
+.l-rule { position: absolute; top: 0; bottom: 0; left: var(--space-3); width: 1px; background: var(--color-2); }
+.l-ledger { display: grid; grid-template-columns: var(--space-2) calc(var(--space-3) - var(--space-2)) minmax(0, 1fr) minmax(120px, 15vw); padding-right: var(--space-1); }
+.l-ledger > :first-child { padding-left: var(--space-1); }
+}
+</style>
+<style data-8b-part="section:nav">
+@layer sections {
+#nav { position: fixed; top: 0; left: 0; right: 0; z-index: 40; height: 64px; pointer-events: none; transition: transform 0.5s cubic-bezier(0.7, 0, 0.2, 1); }
+#nav.is-hidden { transform: translateY(-110%); }
+#nav .nav__logo { position: absolute; top: 14px; left: var(--space-1); display: inline-flex; align-items: center; gap: 9px; min-height: 38px; pointer-events: auto; text-decoration: none; }
+#nav .nav__mark { display: block; flex: 0 0 34px; width: 34px; height: 34px; object-fit: contain; transform: translate(1px, 1px) scale(1.14); }
+#nav .nav__name { font-size: 16px; font-weight: 600; letter-spacing: -0.035em; }
+#nav .nav__menu { position: absolute; top: 16px; right: var(--space-1); pointer-events: auto; }
+#nav .menu { position: fixed; inset: 0; z-index: 60; display: grid; grid-template-rows: auto 1fr auto; background: var(--color-1); pointer-events: auto; overflow-y: auto; padding: 18px var(--space-1) 24px 0; }
+#nav .menu[hidden] { display: none; }
+#nav .menu__rule { position: absolute; top: 0; bottom: 0; left: var(--space-3); width: 1px; background: var(--color-2); }
+#nav .menu__top { display: flex; justify-content: flex-end; }
+#nav .menu__list { align-self: center; display: grid; gap: clamp(6px, 1.4vh, 14px); padding: 32px 0; }
+#nav .menu__list li:nth-child(odd) { margin-left: var(--space-2); }
+#nav .menu__list li:nth-child(even) { margin-left: calc(var(--space-3) + var(--space-4)); }
+#nav .menu__list li:nth-child(odd) .m-link-3 { background-color: var(--color-1); }
+#nav .menu__foot { margin-left: calc(var(--space-3) + var(--space-4)); display: grid; gap: 4px; }
+}
+</style>
+<style data-8b-part="section:opening">
+@layer sections {
+#opening { position: relative; overflow-x: clip; }
+#opening .op-one { position: relative; min-height: 100svh; display: flex; flex-direction: column; padding: 20px var(--space-1) calc(clamp(44px, 6.25vw, 112px) * 0.9 + 34px) 0; }
+#opening .op-rule { transform-origin: 50% 0; }
+#opening .op-where { display: grid; gap: 2px; margin-top: 2px; }
+#opening .op-head { margin-top: auto; padding-top: 40px; }
+#opening .op-name { display: grid; grid-template-columns: var(--space-3) minmax(0, 1fr); align-items: end; }
+#opening .op-what { padding: 0 var(--space-4) 4px var(--space-2); }
+#opening .op-h1 { padding-left: var(--space-4); }
+#opening .ln { display: block; }
+#opening .ln__i { display: inline-block; position: relative; }
+#opening .op-sub { margin-top: 0.12em; }
+#opening .op-a .ln__i { background: var(--color-1); padding-right: 0.08em; }
+#opening .op-in { padding-left: 1.6em; }
+#opening .op-foot { display: grid; grid-template-columns: var(--space-3) minmax(0, 1fr); align-items: center; margin-top: clamp(22px, 4vh, 40px); }
+#opening .op-actions { margin-left: var(--space-4); display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
+#opening .op-level { position: relative; margin: 0 var(--space-4) 0 var(--space-2); height: 26px; border: 1px solid var(--color-2); border-radius: var(--radius-1); --op-travel: max(18px, calc((var(--space-3) - var(--space-2) - var(--space-4)) / 2 - 22px)); }
+#opening .op-level::before, #opening .op-level::after { content: ""; position: absolute; top: 4px; bottom: 4px; width: 1px; background: var(--color-2); }
+#opening .op-level::before { left: calc(50% - 14px); }
+#opening .op-level::after { left: calc(50% + 14px); }
+#opening .op-level__bubble { position: absolute; top: 5px; left: calc(50% - 8px); width: 16px; height: 14px; border-radius: 50%; background: var(--color-6); }
+#opening .op-two { position: relative; min-height: 100svh; display: flex; flex-direction: column; justify-content: space-between; gap: clamp(28px, 6vh, 64px); padding: clamp(72px, 13vh, 132px) var(--space-1) clamp(48px, 9vh, 96px) 0; color: var(--color-1); background: var(--color-2); clip-path: inset(0 0 0 0); --op-tile: clamp(112px, 13vw, 220px); }
+#opening .op-two > * { position: relative; }
+#opening .op-tiles { height: var(--op-tile); }
+#opening .op-tile { position: absolute; top: 0; width: var(--op-tile); height: var(--op-tile); overflow: hidden; }
+#opening .op-tile:nth-child(1) { left: var(--space-1); }
+#opening .op-tile:nth-child(2) { left: calc(var(--space-3) + var(--space-4)); }
+#opening .op-tile:nth-child(3) { left: calc(var(--space-3) + var(--space-4) + var(--op-tile) + 10px); }
+#opening .op-tile:nth-child(4) { right: 0; }
+#opening .op-para { max-width: 40ch; margin-right: var(--space-1); }
+#opening .op-para .m-link-2 { margin-left: 0.2em; }
+#opening .op-say { white-space: nowrap; }
+@media (max-width: 700px) {
+  #opening .op-foot { grid-template-columns: var(--space-3) minmax(0, 1fr); align-items: start; }
+  #opening .op-level { margin-top: 11px; }
+  #opening .op-actions { flex-direction: column; align-items: flex-start; }
+  #opening .op-tiles { height: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding-left: var(--space-1); }
+  #opening .op-tile { position: relative; left: auto; right: auto; width: auto; height: auto; aspect-ratio: 1; }
+  #opening .op-tile:nth-child(n) { left: auto; right: auto; }
+  #opening .op-para { margin-left: var(--space-1); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #opening .op-rule { animation: op-draw 1s cubic-bezier(0.7, 0, 0.2, 1) backwards; }
+  #opening .op-one .ln { animation: op-from-rule-r 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+  #opening .op-one .op-a { animation-name: op-from-rule-l; }
+  #opening .op-h1 .ln:nth-child(2) { animation-delay: 0.06s; }
+  #opening .op-sub .ln:nth-child(1) { animation-delay: 0.12s; }
+  #opening .op-sub .ln:nth-child(2) { animation-delay: 0.18s; }
+  #opening .op-sub .ln:nth-child(3) { animation-delay: 0.24s; }
+  #opening .op-sub .ln:nth-child(4) { animation-delay: 0.3s; }
+  #opening .op-foot { animation: op-rise 0.8s 0.3s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+  #opening .op-level__bubble { animation: op-level 5.4s ease-in-out infinite; }
+  #opening .op-level.is-paused .op-level__bubble { animation-play-state: paused; }
+}
+@keyframes op-draw { from { transform: scaleY(0); } }
+@keyframes op-from-rule-r { from { transform: translateX(-44px); } }
+@keyframes op-from-rule-l { from { transform: translateX(44px); } }
+@keyframes op-rise { from { transform: translateY(14px); } }
+@keyframes op-level {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(calc(var(--op-travel) * -1)); }
+  45% { transform: translateX(calc(var(--op-travel) * 0.75)); }
+  65% { transform: translateX(calc(var(--op-travel) * -0.35)); }
+  82% { transform: translateX(calc(var(--op-travel) * 0.12)); }
+}
+}
+</style>
+<style data-8b-part="section:services">
+@layer sections {
+#services { position: relative; overflow-x: clip; padding: clamp(110px, 18vh, 200px) 0 clamp(90px, 14vh, 160px); }
+#services .sv-h { margin-bottom: clamp(48px, 9vh, 96px); }
+#services .sv-in { padding-left: 1.4em; }
+#services .sv-ledger { position: relative; }
+#services .sv-rule { transform-origin: 50% 0; }
+#services .sv-head { color: var(--color-4); padding-bottom: 14px; }
+#services .sv-head span:nth-child(2) { text-align: right; padding-right: var(--space-4); }
+#services .sv-head span:nth-child(3) { padding-left: var(--space-4); }
+#services .sv-head span:nth-child(4) { text-align: right; }
+#services .sv-row { position: relative; padding-top: 22px; padding-bottom: 30px; }
+#services .sv-line { position: absolute; top: 0; left: var(--space-1); right: var(--space-1); height: 1px; background: var(--color-8); transform-origin: 0 50%; }
+#services .sv-name { padding-right: 18px; }
+#services .sv-send { text-align: right; padding-right: var(--space-4); }
+#services .sv-return { padding-left: var(--space-4); padding-right: 24px; max-width: 46ch; }
+#services .sv-often { text-align: right; padding-top: 4px; }
+@media (max-width: 700px) {
+  #services .sv-rule { left: 50%; }
+  #services .l-ledger { grid-template-columns: 1fr 1fr; }
+  #services .sv-head { display: none; }
+  #services .sv-name { grid-column: 1; padding-bottom: 10px; background: var(--color-1); justify-self: start; position: relative; padding-right: 8px; }
+  #services .sv-often { grid-column: 2; grid-row: 1; padding-left: var(--space-4); }
+  #services .sv-send { grid-column: 1; grid-row: 2; }
+  #services .sv-return { grid-column: 2; grid-row: 2; padding-right: 0; }
+}
+}
+</style>
+<style data-8b-part="section:month">
+@layer sections {
+#month { position: relative; height: 320vh; }
+#month .mo-stage { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; justify-content: center; gap: clamp(32px, 7vh, 72px); padding: 64px var(--space-1) clamp(56px, 12vh, 120px) 0; }
+#month .mo-board { position: relative; margin-left: var(--space-2); }
+#month .mo-scale { position: relative; height: 34px; border-right: 1px solid var(--color-2); background:
+  linear-gradient(var(--color-2), var(--color-2)) 0 100% / 100% 1px no-repeat,
+  repeating-linear-gradient(to right, var(--color-2) 0 1px, transparent 1px calc(100% / 4)) 0 100% / 100% 30px no-repeat,
+  repeating-linear-gradient(to right, var(--color-2) 0 1px, transparent 1px calc(100% / 28)) 0 100% / 100% 12px no-repeat; }
+#month .mo-fill { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--color-6); transform-origin: 0 50%; }
+#month .mo-marker { position: absolute; top: -12px; bottom: 0; right: -1px; width: 2px; background: var(--color-6); }
+#month .mo-tasks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+#month .mo-task { padding: 22px clamp(14px, 2vw, 32px) 0 0; display: grid; align-content: start; gap: 8px; transition: color 0.3s; }
+#month .mo-day { color: var(--color-6); transition: color 0.3s; }
+#month .mo-task .m-text { max-width: 30ch; }
+#month .mo-note { margin-top: -8px; }
+@media (max-width: 700px) {
+  #month { height: 300vh; }
+  #month .mo-stage { gap: 26px; padding-bottom: 76px; }
+  #month .mo-board { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 14px; }
+  #month .mo-scale { height: auto; border-right: 0; border-bottom: 1px solid var(--color-2); background:
+    linear-gradient(var(--color-2), var(--color-2)) 0 0 / 1px 100% no-repeat,
+    repeating-linear-gradient(to bottom, var(--color-2) 0 1px, transparent 1px calc(100% / 4)) 0 0 / 22px 100% no-repeat,
+    repeating-linear-gradient(to bottom, var(--color-2) 0 1px, transparent 1px calc(100% / 28)) 0 0 / 9px 100% no-repeat; }
+  #month .mo-fill { top: 0; bottom: 0; left: -1px; right: auto; width: 3px; height: auto; transform-origin: 50% 0; }
+  #month .mo-marker { top: auto; left: -6px; right: 0; bottom: 0; width: auto; height: 2px; }
+  #month .mo-tasks { grid-template-columns: 1fr; grid-auto-rows: 1fr; }
+  #month .mo-task { padding: 0 0 16px; gap: 4px; }
+  #month .mo-task .m-text { font-size: 14px; line-height: 1.38; }
+}
+}
+</style>
+<style data-8b-part="section:clients">
+@layer sections {
+#clients { position: relative; height: 340vh; }
+#clients .cl-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; perspective: 1500px; }
+#clients .cl-title { position: absolute; left: 0; right: 0; top: 50%; z-index: 2; display: flex; justify-content: space-between; align-items: center; padding: 0 var(--space-1); transform: translateY(-50%); font-size: clamp(34px, 5vw, 88px); white-space: nowrap; pointer-events: none; }
+#clients .cl-half { display: inline-block; }
+#clients .cl-globe { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform-style: preserve-3d; --cl-r: clamp(150px, 19vw, 300px); --cl-w: clamp(70px, 9.6vw, 150px); --cl-h: calc(var(--cl-w) * 0.76); }
+#clients .cl-card { position: absolute; left: calc(var(--cl-w) / -2); top: calc(var(--cl-h) / -2); width: var(--cl-w); height: var(--cl-h); transform-style: preserve-3d; transform: rotateY(var(--lon)) rotateX(var(--lat)) translateZ(var(--cl-r)); }
+#clients .cl-face { position: absolute; inset: 0; isolation: isolate; overflow: hidden; backface-visibility: hidden; display: flex; flex-direction: column; justify-content: space-between; padding: 8px; }
+#clients .cl-face:has(.cl-photo) { padding: 8px; }
+#clients .cl-face .cl-photo { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.08); }
+#clients .cl-face::before { content: ""; position: absolute; inset: 0; z-index: 0; background: rgba(255,255,255,.58); pointer-events: none; }
+#clients .cl-face > span { position: relative; z-index: 1; }
+#clients .cl-card::after { content: ""; position: absolute; inset: 0; background-color: var(--color-1); background-image: linear-gradient(rgba(255,255,255,.5),rgba(255,255,255,.5)),var(--cl-photo); background-size: cover; background-position: center; filter: grayscale(1); box-shadow: var(--shadow-3); transform: rotateY(180deg) translateZ(1px); backface-visibility: hidden; }
+#clients .cl-trade { color: var(--color-4); font-weight: 500; }
+#clients .cl-note { position: absolute; left: calc(var(--space-3) + var(--space-4)); bottom: clamp(64px, 12vh, 120px); }
+@media (max-width: 700px) {
+  #clients { height: 300vh; }
+  #clients .cl-title { top: 0; bottom: 0; transform: none; display: block; padding: 0; }
+  #clients .cl-half { position: absolute; }
+  #clients .cl-half--a { left: var(--space-1); top: 88px; }
+  #clients .cl-half--b { right: var(--space-1); bottom: 118px; }
+  #clients .cl-globe { --cl-r: 118px; --cl-w: 62px; }
+  #clients .cl-face { padding: 5px; }
+  #clients .cl-face .m-text-3 { font-size: 8px; }
+  #clients .cl-note { left: var(--space-1); bottom: 84px; }
+}
+}
+</style>
+<style data-8b-part="section:prices">
+@layer sections {
+#prices { position: relative; overflow-x: clip; padding: clamp(110px, 18vh, 200px) 0 clamp(90px, 14vh, 160px); }
+#prices .pr-h { margin-bottom: clamp(48px, 9vh, 96px); }
+#prices .pr-cols { color: var(--color-4); padding-bottom: 12px; }
+#prices .pr-cols span:nth-child(3) { padding-left: var(--space-4); }
+#prices .pr-cols span:nth-child(4) { text-align: right; }
+#prices .pr-plan { position: relative; padding-top: 20px; padding-bottom: 34px; }
+#prices .pr-rule { position: absolute; top: 0; left: var(--space-1); right: var(--space-1); height: 1px; background: var(--color-2); transform-origin: 0 50%; }
+#prices .pr-for { padding-right: 20px; color: var(--color-4); }
+#prices .pr-items { padding-left: var(--space-4); padding-right: 24px; }
+#prices .pr-items li { padding: 3px 0 4px; border-bottom: 1px solid var(--color-8); }
+#prices .pr-fee { text-align: right; }
+#prices .pr-fee .m-text-3 { display: block; margin-top: 4px; color: var(--color-4); }
+#prices .pr-note { margin-top: 36px; max-width: 52ch; }
+@media (max-width: 700px) {
+  #prices .pr-cols { display: none; }
+  #prices .l-ledger { grid-template-columns: minmax(0, 1fr) auto; row-gap: 10px; padding-left: var(--space-1); }
+  #prices .l-ledger > :first-child { padding-left: 0; }
+  #prices .pr-for { grid-column: 1 / -1; grid-row: 2; }
+  #prices .pr-items { grid-column: 1 / -1; padding: 0; }
+  #prices .pr-fee { grid-column: 2; grid-row: 1; }
+  #prices .pr-note { margin-left: var(--space-1); margin-right: var(--space-1); }
+}
+}
+</style>
+<style data-8b-part="section:switch">
+@layer sections {
+#switch { position: relative; height: 260vh; }
+#switch .sw-stage { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; justify-content: center; gap: clamp(36px, 7vh, 72px); padding: 64px var(--space-1) clamp(64px, 13vh, 130px) 0; }
+#switch .sw-body { position: relative; display: grid; grid-template-columns: var(--space-3) minmax(0, 1fr); }
+#switch .sw-rule { top: -24px; bottom: -24px; }
+#switch .sw-old { padding: 0 var(--space-4) 0 var(--space-2); text-align: right; display: grid; gap: 10px; align-content: start; }
+#switch .sw-old .m-text-3 { color: var(--color-4); }
+#switch .sw-tiles { display: flex; gap: 10px; padding-left: var(--space-4); }
+#switch .sw-tile { position: relative; width: clamp(170px, 17vw, 270px); aspect-ratio: 1; display: flex; flex-direction: column; gap: 8px; padding: 16px; transition: background-color 0.35s, color 0.35s; }
+#switch .sw-ring { width: 40px; height: 40px; margin-bottom: auto; transform: rotate(-90deg); }
+#switch .sw-ring circle { fill: none; stroke-width: 2.5; }
+#switch .sw-ring__track { stroke: var(--color-5); }
+#switch .sw-ring__arc { stroke: var(--color-6); stroke-dasharray: 1; stroke-dashoffset: 0; }
+#switch .sw-text { opacity: 1; }
+@media (max-width: 900px) {
+  #switch .sw-body { grid-template-columns: 1fr; gap: 22px; }
+  #switch .sw-rule { display: none; }
+  #switch .sw-old { text-align: left; padding: 0 0 0 var(--space-1); }
+  #switch .sw-tiles { flex-direction: column; padding-left: var(--space-1); gap: 8px; }
+  #switch .sw-tile { width: auto; aspect-ratio: auto; display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 14px; row-gap: 2px; padding: 12px 14px; }
+  #switch .sw-ring { grid-row: 1 / 3; margin: 0; }
+  #switch .sw-text { font-size: 14px; line-height: 1.35; }
+}
+}
+</style>
+<style data-8b-part="section:team">
+@layer sections {
+#team { position: relative; padding: clamp(110px, 18vh, 200px) 0 clamp(90px, 14vh, 160px); }
+#team .tm-h { margin-bottom: clamp(48px, 9vh, 96px); }
+#team .tm-row { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(10px, 1.4vw, 20px); margin: 0 var(--space-1) 0 var(--space-2); }
+#team .tm-card { display: grid; align-content: start; gap: 8px; background: var(--color-1); }
+#team .tm-photo { aspect-ratio: 6 / 5; overflow: hidden; margin-bottom: 8px; background: var(--color-3); }
+#team .tm-photo img { display: block; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.04); transition: transform .7s cubic-bezier(.2,.7,.2,1); }
+#team .tm-card:hover .tm-photo img { transform: scale(1.04); }
+#team .tm-role { color: var(--color-4); }
+#team .tm-card .m-text { max-width: 32ch; }
+@media (max-width: 700px) {
+  #team .tm-row { grid-template-columns: 1fr 1fr; row-gap: 32px; margin-left: var(--space-1); }
+  #team .tm-photo { aspect-ratio: 6 / 5; }
+  #team .tm-card .m-text { font-size: 14px; line-height: 1.38; }
+}
+}
+</style>
+<style data-8b-part="section:principle">
+@layer sections {
+#principle { position: relative; padding: clamp(110px, 20vh, 220px) var(--space-1) clamp(110px, 20vh, 220px) 0; overflow-x: clip; }
+#principle .pc-cap { margin-bottom: 28px; color: var(--color-4); }
+#principle .pc-q { font-size: clamp(38px, 8.6vw, 156px); line-height: 0.9; }
+#principle .pc-l { white-space: nowrap; }
+#principle .pc-in { padding-left: 1.2em; }
+#principle .pc-dot { display: inline-block; color: var(--color-6); }
+}
+</style>
+<style data-8b-part="section:faq">
+@layer sections {
+#faq { position: relative; padding: clamp(110px, 18vh, 200px) 0 clamp(90px, 14vh, 160px); }
+#faq .fq-h { margin-bottom: clamp(48px, 9vh, 96px); }
+#faq .fq-list { margin: 0 var(--space-1) 0 calc(var(--space-3) + var(--space-4)); }
+#faq .fq-item { position: relative; }
+#faq .fq-line { position: absolute; top: 0; left: 0; right: 0; height: 1px; background: var(--color-2); transform-origin: 0 50%; }
+#faq .fq-q { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; padding: 20px 0 22px; cursor: pointer; list-style: none; }
+#faq .fq-q::-webkit-details-marker { display: none; }
+#faq .fq-icon { position: relative; flex: none; width: 18px; height: 18px; margin-top: 4px; }
+#faq .fq-icon::before, #faq .fq-icon::after { content: ""; position: absolute; left: 0; right: 0; top: calc(50% - 1px); height: 2px; background: var(--color-2); transition: transform 0.35s cubic-bezier(0.7, 0, 0.2, 1); }
+#faq .fq-icon::after { transform: rotate(90deg); }
+#faq details[open] .fq-icon::after { transform: rotate(0deg); }
+#faq .fq-a { max-width: 58ch; padding: 0 0 26px; }
+@media (max-width: 700px) {
+  #faq .fq-list { margin-left: var(--space-1); }
+}
+}
+</style>
+<style data-8b-part="section:reviews">
+@layer sections {
+#reviews { position: relative; padding: clamp(110px, 18vh, 200px) 0 clamp(60px, 10vh, 120px); }
+#reviews .rv-h { margin-bottom: clamp(48px, 9vh, 96px); }
+#reviews .rv-stack { position: relative; margin: 0 var(--space-1) 0 var(--space-2); }
+#reviews .rv-sheet { position: sticky; isolation: isolate; overflow: hidden; top: calc(12vh + var(--i) * 16px); min-height: min(62vh, 560px); display: flex; flex-direction: column; justify-content: space-between; gap: 32px; padding: clamp(22px, 3vw, 44px); margin-bottom: 18vh; }
+#reviews .rv-banner { position: absolute; inset: 0 0 auto; z-index: 0; display: block; width: 100%; height: 48%; object-fit: cover; filter: grayscale(1) contrast(1.04); }
+#reviews .rv-sheet::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg,rgba(255,255,255,.38) 0%,rgba(255,255,255,.72) 34%,rgba(255,255,255,.98) 52%,transparent 74%); pointer-events: none; }
+#reviews .rv-sheet > :not(.rv-banner) { position: relative; z-index: 2; }
+#reviews .rv-sheet:hover .rv-banner { transform: scale(1.025); transition: transform .65s cubic-bezier(.2,.7,.2,1); }
+#reviews .rv-sheet:last-child { margin-bottom: 0; }
+#reviews .rv-quote { font-size: clamp(24px, 3.2vw, 50px); line-height: 1.05; letter-spacing: -0.035em; max-width: 22ch; }
+#reviews .rv-who { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+#reviews .rv-who span + span { color: var(--color-4); }
+@media (max-width: 700px) {
+  #reviews .rv-stack { margin-left: var(--space-1); }
+  #reviews .rv-sheet { top: calc(80px + var(--i) * 12px); min-height: 56vh; margin-bottom: 14vh; }
+  #reviews .rv-banner { height: 43%; }
+}
+}
+</style>
+<style data-8b-part="section:contact">
+@layer sections {
+#contact { position: relative; overflow-x: clip; padding: clamp(110px, 18vh, 200px) 0 clamp(90px, 14vh, 160px); }
+#contact .ct-clock { display: flex; justify-content: space-between; align-items: center; padding: 0 var(--space-1); white-space: nowrap; }
+#contact .ct-frame { flex: none; display: block; width: clamp(130px, 22vw, 320px); aspect-ratio: 1 / 1; background: #111; overflow: hidden; }
+#contact .ct-frame-image { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .65s cubic-bezier(.2,.7,.2,1); }
+#contact .ct-frame:hover .ct-frame-image { transform: scale(1.035); }
+#contact .ct-days { margin: 18px 0 clamp(72px, 14vh, 140px); text-align: center; }
+#contact .ct-grid { position: relative; display: grid; grid-template-columns: var(--space-3) minmax(0, 1fr); }
+#contact .ct-rule { top: 0; bottom: 0; }
+#contact .ct-lines { padding: 6px var(--space-4) 0 var(--space-2); display: grid; gap: 20px; align-content: start; }
+#contact .ct-lines dt { color: var(--color-4); margin-bottom: 4px; }
+#contact .ct-lines dd { font-weight: 500; }
+#contact .ct-right { padding: 0 var(--space-1) 0 var(--space-4); }
+#contact .ct-h { margin-bottom: clamp(36px, 6vh, 60px); }
+#contact .ct-form { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 28px; max-width: 760px; }
+#contact .ct-wide { grid-column: 1 / -1; }
+#contact .ct-send { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+#contact .ct-thanks { color: var(--color-2); }
+@media (max-width: 700px) {
+  #contact .ct-clock { font-size: 30px; }
+  #contact .ct-frame { width: 82px; }
+  #contact .ct-grid { grid-template-columns: 1fr; gap: 48px; }
+  #contact .ct-rule { display: none; }
+  #contact .ct-lines { padding: 0 var(--space-1); order: 2; }
+  #contact .ct-right { padding-left: var(--space-1); }
+  #contact .ct-form { grid-template-columns: 1fr; }
+}
+}
+</style>
+<style data-8b-part="section:footer">
+@layer sections {
+#footer { position: relative; padding: clamp(60px, 10vh, 110px) 0 0; }
+#footer .ft-inner { position: relative; z-index: 1; padding: 0 var(--space-1); }
+#footer .ft-top { position: relative; display: grid; grid-template-columns: calc(var(--space-3) - var(--space-1)) minmax(0, 1fr) auto; align-items: start; gap: 24px 0; border-top: 1px solid var(--color-2); padding-top: 22px; }
+#footer .ft-tag { padding-right: var(--space-4); }
+#footer .ft-links { display: flex; flex-wrap: wrap; gap: 10px 22px; padding-left: var(--space-4); }
+#footer .ft-icons { display: flex; gap: 8px; }
+#footer .ft-word { display: flex; margin-top: clamp(48px, 10vh, 110px); font-size: min(34vw, (100vw - 2 * var(--space-1)) / (var(--len) * 0.45)); line-height: 0.8; white-space: nowrap; }
+#footer .ft-a, #footer .ft-b { display: inline-block; }
+#footer .ft-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; padding: 16px 0 20px; }
+#footer .ghost { position: fixed; left: 0; right: 0; bottom: 0; z-index: 0; display: flex; justify-content: space-between; padding: 0 var(--space-1) 14px; color: var(--color-5); font-size: clamp(44px, 6.25vw, 112px); pointer-events: none; overflow: hidden; }
+#footer .ghost span { display: inline-block; line-height: 0.82; }
+@media (max-width: 700px) {
+  #footer .ft-top { grid-template-columns: 1fr auto; }
+  #footer .ft-links { grid-column: 1 / -1; grid-row: 2; padding-left: 0; }
+}
+}
+</style>
+<style data-8b-part="scene-style:month">
+@layer scenes {
+@media (prefers-reduced-motion: no-preference) {
+  #month[data-month] .mo-task:not(.is-on) { color: var(--color-4); }
+  #month[data-month] .mo-task:not(.is-on) .mo-day { color: var(--color-4); }
+}
+}
+</style>
+<style data-8b-part="scene-style:switch">
+@layer scenes {
+@media (prefers-reduced-motion: no-preference) {
+  #switch[data-switch] .sw-tile:not(.is-done) { background: var(--color-3); color: var(--color-2); }
+}
+}
+</style>
+<style id="fieldnotes-adaptations">
+.fn-tile { position:relative;isolation:isolate;overflow:hidden;width:100%;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:16px;background:#0b0b0b;color:#fff; }
+.fn-tile::before { content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.46),rgba(0,0,0,.72));pointer-events:none; }
+.fn-tile__image { position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08);transform:scale(1.03);transition:transform .8s cubic-bezier(.2,.7,.2,1); }
+.fn-tile:hover .fn-tile__image { transform:scale(1.09); }
+.fn-tile > :not(.fn-tile__image) { position:relative;z-index:2; }
+.fn-tile span,.fn-tile small { font-size:10px;line-height:1.4;color:#b8b8b8; }
+.fn-tile strong { max-width:10ch;font-size:clamp(18px,2vw,30px);font-weight:500;line-height:1;letter-spacing:-.04em; }
+.fn-tile--light { background:#f2f2f2;color:#0b0b0b; }.fn-tile--light::before { background:linear-gradient(180deg,rgba(255,255,255,.56),rgba(255,255,255,.82)); }.fn-tile--light .fn-tile__image { filter:contrast(1.02); }.fn-tile--light span,.fn-tile--light small { color:#4b4b4b; }.fn-tile--mid { background:#d12a1e;color:#fff; }.fn-tile--mid::before { background:linear-gradient(180deg,rgba(209,42,30,.68),rgba(133,18,11,.84)); }.fn-tile--mid span,.fn-tile--mid small { color:#f4d4d1; }
+#contact .ct-form { display:flex;flex-wrap:wrap;align-items:center;gap:18px 26px; }
+#contact .ct-form .m-link { margin-top:0; }
+#contact .ct-thanks { margin-top:18px;color:#aaa; }
+@media (max-width:700px) { .fn-tile { padding:10px; }.fn-tile strong { font-size:16px; }.fn-tile span,.fn-tile small { font-size:8px; } #contact .ct-form { align-items:flex-start;flex-direction:column; } }
+</style>
+</head>
+<body>
+
+<header id="nav" class="nav" data-8b-section="navigation">
+  <a class="nav__logo" href="#opening" aria-label="Fieldnotes home"><img class="nav__mark" src="./fieldnotes-mark.svg" alt=""><span class="nav__name">Fieldnotes</span></a>
+  <button class="m-btn-3 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn-3__label">Menu</span></button>
+  <div class="menu" id="menu" data-lenis-prevent hidden>
+    <span class="menu__rule" aria-hidden="true"></span>
+    <div class="menu__top"><button class="m-icon menu__close" type="button" aria-label="Close menu"><svg class="m-icon__glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+    <nav aria-label="Main navigation"><ul class="menu__list">
+      <li><a class="m-link-3" href="#services">Capabilities</a></li>
+      <li><a class="m-link-3" href="#month">Workflow</a></li>
+      <li><a class="m-link-3" href="#clients">Sources</a></li>
+      <li><a class="m-link-3" href="#prices">Reports</a></li>
+      <li><a class="m-link-3" href="#switch">Grounding</a></li>
+      <li><a class="m-link-3" href="#faq">Questions</a></li>
+      <li><a class="m-link-3" href="#reviews">Comparison</a></li>
+      <li><a class="m-link-3" href="#contact" data-fieldnotes-action="start">Start an analysis</a></li>
+    </ul></nav>
+    <div class="menu__foot"><p class="m-text-3">Every claim stays tied to its source paragraph.</p></div>
+  </div>
+</header>
+<main>
+
+<section id="opening" class="op" data-8b-section="opening">
+  <div class="op-one">
+    <span class="l-rule op-rule" aria-hidden="true"></span>
+    <p class="m-text-3 op-where l-b"><span>Fieldnotes</span><span>Research across coverage</span></p>
+    <div class="op-head">
+      <div class="op-name">
+        <p class="m-text-3 op-what">News analysis workspace</p>
+        <h1 class="m-text-2 op-h1"><span class="ln"><span class="ln__i">Fieldnotes</span></span> <span class="ln"><span class="ln__i">News analysis</span></span></h1>
+      </div>
+      <p class="m-text-2 op-sub">
+        <span class="ln l-a op-a"><span class="ln__i">Read the story</span></span>
+        <span class="ln l-a op-a"><span class="ln__i">between the</span></span>
+        <span class="ln l-b"><span class="ln__i">stories,</span></span>
+        <span class="ln l-b op-in"><span class="ln__i">with sources.</span></span>
+      </p>
+      <div class="op-foot">
+        <div class="op-level" aria-hidden="true"><span class="op-level__bubble"></span></div>
+        <div class="op-actions">
+          <a class="m-btn" href="#" data-fieldnotes-action="start"><span class="m-btn__label">Start an analysis</span></a>
+          <a class="m-link" href="#services">See how it works</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="op-two">
+    <ul class="op-tiles">
+      <li class="op-tile"><div class="fn-tile"><img class="fn-tile__image" src="./images/editorial-newspaper.jpg" alt=""><span>ARTICLE 01</span><strong>Source text</strong><small>Paragraphs indexed</small></div></li>
+      <li class="op-tile"><div class="fn-tile fn-tile--light"><img class="fn-tile__image" src="./images/highlighted-research.jpg" alt=""><span>CLAIM 01</span><strong>Exact quote</strong><small>Checked in its paragraph</small></div></li>
+      <li class="op-tile"><div class="fn-tile fn-tile--mid"><img class="fn-tile__image" src="./images/photojournalism-event.jpg" alt=""><span>EVENT</span><strong>Coverage compared</strong><small>Across distinct sources</small></div></li>
+      <li class="op-tile"><div class="fn-tile"><img class="fn-tile__image" src="./images/editorial-archive.jpg" alt=""><span>REPORT</span><strong>Citations kept</strong><small>Article · paragraph</small></div></li>
+    </ul>
+    <p class="m-text op-para l-b">Collect reporting on one event, keep each source distinct, and review every claim before it enters a report. <a class="m-link-2" href="#month">Follow the research flow</a></p>
+    <p class="m-text-2 op-say">
+      <span class="ln"><span class="ln__i l-left">source</span><span class="ln__i">to claim,</span></span>
+      <span class="ln l-a"><span class="ln__i">claim to</span></span>
+      <span class="ln l-a"><span class="ln__i">paragraph.</span></span>
+    </p>
+  </div>
+</section>
+
+
+<section id="services" class="sv" data-8b-section="services">
+  <h2 class="m-text-2 sv-h"><span class="l-a">Four steps</span><span class="l-b">from source</span><span class="l-b sv-in">to report.</span></h2>
+  <div class="sv-ledger">
+    <span class="l-rule sv-rule" aria-hidden="true" data-8b-motion="rule"></span>
+    <div class="l-ledger sv-head m-text-3" aria-hidden="true"><span>Step</span><span>You bring</span><span>Fieldnotes organizes</span><span>Review</span></div>
+    <ul class="sv-rows">
+      <li class="l-ledger sv-row"><h3 class="m-text-4 sv-name">Collect</h3><p class="m-text sv-send" data-8b-motion="post">Article links, PDFs, RSS feeds, or text you already have.</p><p class="m-text sv-return" data-8b-motion="post" data-post="right">Articles stored with source details and indexed paragraphs.</p><p class="m-text-3 sv-often">As needed</p><span class="sv-line" aria-hidden="true" data-8b-motion="rule"></span></li>
+      <li class="l-ledger sv-row"><h3 class="m-text-4 sv-name">Ground</h3><p class="m-text sv-send" data-8b-motion="post">Article text and the claims you want to review.</p><p class="m-text sv-return" data-8b-motion="post" data-post="right">Exact quotes matched to their source paragraphs.</p><p class="m-text-3 sv-often">Human reviewed</p><span class="sv-line" aria-hidden="true" data-8b-motion="rule"></span></li>
+      <li class="l-ledger sv-row"><h3 class="m-text-4 sv-name">Compare</h3><p class="m-text sv-send" data-8b-motion="post">Articles grouped around an event.</p><p class="m-text sv-return" data-8b-motion="post" data-post="right">Agreements, differences, and open questions with citations.</p><p class="m-text-3 sv-often">When ready</p><span class="sv-line" aria-hidden="true" data-8b-motion="rule"></span></li>
+      <li class="l-ledger sv-row"><h3 class="m-text-4 sv-name">Report</h3><p class="m-text sv-send" data-8b-motion="post">Claims you reviewed and kept.</p><p class="m-text sv-return" data-8b-motion="post" data-post="right">A fixed report with article and paragraph references.</p><p class="m-text-3 sv-often">PDF · DOCX</p><span class="sv-line" aria-hidden="true" data-8b-motion="rule"></span></li>
+    </ul>
+  </div>
+</section>
+
+
+<section id="month" class="mo" data-8b-section="month">
+  <div class="mo-stage">
+    <h2 class="m-text-2 mo-h"><span class="l-a">A research</span><span class="l-b">pass in four</span><span class="l-b">steps.</span></h2>
+    <div class="mo-board"><div class="mo-scale" aria-hidden="true"><span class="mo-fill"></span></div><span class="mo-marker" aria-hidden="true"></span>
+      <ol class="mo-tasks">
+        <li class="mo-task"><p class="m-text-3 mo-day">01</p><h3 class="m-text-4">Sources collected</h3><p class="m-text">Add article URLs, PDFs, feeds, or text already on hand.</p></li>
+        <li class="mo-task"><p class="m-text-3 mo-day">02</p><h3 class="m-text-4">Paragraphs indexed</h3><p class="m-text">Each article is stored in stable, reviewable paragraph units.</p></li>
+        <li class="mo-task"><p class="m-text-3 mo-day">03</p><h3 class="m-text-4">Claims checked</h3><p class="m-text">Quotes are string-matched to their source paragraph.</p></li>
+        <li class="mo-task"><p class="m-text-3 mo-day">04</p><h3 class="m-text-4">Report reviewed</h3><p class="m-text">You review the ledger before cited claims are assembled.</p></li>
+      </ol>
+    </div>
+    <p class="m-text-3 mo-note l-b">Your review stays part of the process.</p>
+  </div>
+</section>
+
+
+<section id="clients" class="cl" data-8b-section="clients">
+  <div class="cl-stage">
+    <h2 class="m-text-2 cl-title"><span class="cl-half cl-half--a">Sources</span> <span class="cl-half cl-half--b">stay distinct</span></h2>
+    <ul class="cl-globe" aria-label="Illustration of distinct newspaper articles and source paragraphs">
+      <li class="cl-card" style="--lat:74deg;--lon:0deg;--cl-photo:url('./images/newspaper-detail.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/newspaper-detail.jpg" alt=""><span class="m-text-3">Article 01</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:62deg;--lon:137deg;--cl-photo:url('./images/highlighted-research.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/highlighted-research.jpg" alt=""><span class="m-text-3">Article 02</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:54deg;--lon:275deg;--cl-photo:url('./images/printed-text.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/printed-text.jpg" alt=""><span class="m-text-3">Article 03</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:46deg;--lon:52deg;--cl-photo:url('./images/document-review.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/document-review.jpg" alt=""><span class="m-text-3">Article 04</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:38deg;--lon:190deg;--cl-photo:url('./images/open-book.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/open-book.jpg" alt=""><span class="m-text-3">Article 05</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:31deg;--lon:327deg;--cl-photo:url('./images/archival-paper.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/archival-paper.jpg" alt=""><span class="m-text-3">Article 06</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:24deg;--lon:105deg;--cl-photo:url('./images/editorial-archive.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/editorial-archive.jpg" alt=""><span class="m-text-3">Article 07</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:17deg;--lon:242deg;--cl-photo:url('./images/editorial-newspaper.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/editorial-newspaper.jpg" alt=""><span class="m-text-3">Article 08</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:10deg;--lon:20deg;--cl-photo:url('./images/newspaper-detail.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/newspaper-detail.jpg" alt=""><span class="m-text-3">Article 09</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:4deg;--lon:155deg;--cl-photo:url('./images/highlighted-research.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/highlighted-research.jpg" alt=""><span class="m-text-3">Article 10</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:-9deg;--lon:288deg;--cl-photo:url('./images/printed-text.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/printed-text.jpg" alt=""><span class="m-text-3">Article 11</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:-18deg;--lon:70deg;--cl-photo:url('./images/document-review.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/document-review.jpg" alt=""><span class="m-text-3">Article 12</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:-27deg;--lon:215deg;--cl-photo:url('./images/archival-paper.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/archival-paper.jpg" alt=""><span class="m-text-3">Article 13</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+      <li class="cl-card" style="--lat:-36deg;--lon:340deg;--cl-photo:url('./images/open-book.jpg')"><div class="cl-face m-surface"><img class="cl-photo" src="./images/open-book.jpg" alt=""><span class="m-text-3">Article 14</span><span class="m-text-3 cl-trade">Source paragraph</span></div></li>
+    </ul>
+    <p class="m-text-3 cl-note">A shared event does not merge the sources or their citations.</p>
+  </div>
+</section>
+
+
+<section id="prices" class="pr" data-8b-section="prices">
+  <h2 class="m-text-2 pr-h"><span class="pr-l1"><span class="l-left">A</span>report,</span><span class="l-a">built from review.</span></h2>
+  <div class="pr-table">
+    <div class="l-ledger pr-cols m-text-3" aria-hidden="true"><span>Section</span><span>Purpose</span><span>What stays visible</span><span>Reference</span></div>
+    <ul class="pr-plans">
+      <li class="l-ledger pr-plan"><h3 class="m-text-4 pr-name">Situation</h3><p class="m-text pr-for">A short orientation to the event</p><ul class="pr-items"><li class="m-text">Three-line overview</li><li class="m-text">Based on reviewed sources</li></ul><p class="m-text-4 pr-fee" data-8b-motion="post" data-post="right">01<span class="m-text-3">overview</span></p><span class="pr-rule" aria-hidden="true" data-8b-motion="rule"></span></li>
+      <li class="l-ledger pr-plan"><h3 class="m-text-4 pr-name">Developments</h3><p class="m-text pr-for">Cited points about what happened</p><ul class="pr-items"><li class="m-text">Claims kept by the reviewer</li><li class="m-text">Source links and dates</li></ul><p class="m-text-4 pr-fee" data-8b-motion="post" data-post="right">02<span class="m-text-3">citations</span></p><span class="pr-rule" aria-hidden="true" data-8b-motion="rule"></span></li>
+      <li class="l-ledger pr-plan"><h3 class="m-text-4 pr-name">Claim ledger</h3><p class="m-text pr-for">Sourcing status for each claim</p><ul class="pr-items"><li class="m-text">Sourced, partial, or unsourced</li><li class="m-text">Exact quote and paragraph</li></ul><p class="m-text-4 pr-fee" data-8b-motion="post" data-post="right">03<span class="m-text-3">review</span></p><span class="pr-rule" aria-hidden="true" data-8b-motion="rule"></span></li>
+      <li class="l-ledger pr-plan"><h3 class="m-text-4 pr-name">Open questions</h3><p class="m-text pr-for">What this coverage has not established</p><ul class="pr-items"><li class="m-text">Differences and omissions</li><li class="m-text">Questions left explicit</li></ul><p class="m-text-4 pr-fee" data-8b-motion="post" data-post="right">04<span class="m-text-3">context</span></p><span class="pr-rule" aria-hidden="true" data-8b-motion="rule"></span></li>
+    </ul>
+  </div>
+  <p class="m-text-3 pr-note">Every report statement is checked against a stored article paragraph before export.</p>
+</section>
+
+
+<section id="switch" class="sw" data-8b-section="switch">
+  <div class="sw-stage">
+    <h2 class="m-text-2 sw-h"><span class="l-a">Grounding</span><span class="l-b">is a code</span><span class="l-b">check.</span></h2>
+    <div class="sw-body"><span class="l-rule sw-rule" aria-hidden="true"></span>
+      <div class="sw-old"><p class="m-text-3">Before a claim is saved</p><p class="m-text">A model can propose a quote. Code checks whether that exact text appears in the indexed source paragraph.</p></div>
+      <ol class="sw-tiles">
+        <li class="sw-tile m-surface-3"><svg class="sw-ring" viewBox="0 0 40 40" aria-hidden="true"><circle class="sw-ring__track" cx="20" cy="20" r="17"/><circle class="sw-ring__arc" cx="20" cy="20" r="17" pathLength="1"/></svg><h3 class="m-text-4">Match the quote</h3><p class="m-text sw-text">A quote absent from its paragraph is rejected.</p></li>
+        <li class="sw-tile m-surface-3"><svg class="sw-ring" viewBox="0 0 40 40" aria-hidden="true"><circle class="sw-ring__track" cx="20" cy="20" r="17"/><circle class="sw-ring__arc" cx="20" cy="20" r="17" pathLength="1"/></svg><h3 class="m-text-4">Keep the location</h3><p class="m-text sw-text">The saved claim retains its article and paragraph index.</p></li>
+        <li class="sw-tile m-surface-3"><svg class="sw-ring" viewBox="0 0 40 40" aria-hidden="true"><circle class="sw-ring__track" cx="20" cy="20" r="17"/><circle class="sw-ring__arc" cx="20" cy="20" r="17" pathLength="1"/></svg><h3 class="m-text-4">Review before use</h3><p class="m-text sw-text">You check the claim ledger before building a report.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+<section id="team" class="tm" data-8b-section="team">
+  <h2 class="m-text-2 tm-h"><span class="l-a">One workspace,</span><span class="l-b">four useful views.</span></h2>
+  <ul class="tm-row">
+    <li class="tm-card"><div class="tm-photo"><img src="./images/fieldnotes-articles.png" alt="Stack of newspapers with a front-page headline"></div><h3 class="m-text-4">Articles</h3><p class="m-text-3 tm-role">Source library</p><p class="m-text">Browse article text, indexed paragraphs, and ingestion status.</p></li>
+    <li class="tm-card"><div class="tm-photo"><img src="./images/fieldnotes-claims.png" alt="Fountain pen over printed document text"></div><h3 class="m-text-4">Claims</h3><p class="m-text-3 tm-role">Review ledger</p><p class="m-text">Inspect exact quotes, paragraph references, and sourcing labels.</p></li>
+    <li class="tm-card"><div class="tm-photo"><img src="./images/fieldnotes-events.png" alt="Press cameras and microphones at a public event"></div><h3 class="m-text-4">Events</h3><p class="m-text-3 tm-role">Coverage comparison</p><p class="m-text">Group coverage and compare what outlets include or leave open.</p></li>
+    <li class="tm-card"><div class="tm-photo"><img src="./images/fieldnotes-reports.png" alt="Stack of reports with a report folder on top"></div><h3 class="m-text-4">Reports</h3><p class="m-text-3 tm-role">Cited export</p><p class="m-text">Assemble reviewed claims into the fixed report format.</p></li>
+  </ul>
+</section>
+
+
+<section id="principle" class="pc" data-8b-section="principle">
+  <p class="m-text-3 pc-cap l-b">The Fieldnotes rule</p>
+  <blockquote class="m-text-2 pc-q"><span class="pc-l l-a">Every claim</span><span class="pc-l l-b">stays tied</span><span class="pc-l l-a">to its source</span><span class="pc-l l-b pc-in">paragraph<span class="pc-dot">.</span></span></blockquote>
+</section>
+
+
+<section id="faq" class="fq" data-8b-section="faq">
+  <h2 class="m-text-2 fq-h"><span class="l-a">Questions</span><span class="l-b">about the</span><span class="l-b">workflow.</span></h2>
+  <div class="fq-list"><div class="fq-item"><span class="fq-line" aria-hidden="true" data-8b-motion="rule"></span><details><summary class="m-text-4 fq-q"><span>Does Fieldnotes decide whether a story is true?</span><span class="fq-icon" aria-hidden="true"></span></summary><p class="m-text fq-a">No. It organizes and compares reporting and can surface published fact-check matches for your review. A match is evidence to inspect, not a verdict about an article.</p></details></div><div class="fq-item"><span class="fq-line" aria-hidden="true" data-8b-motion="rule"></span><details><summary class="m-text-4 fq-q"><span>Can it read any article link?</span><span class="fq-icon" aria-hidden="true"></span></summary><p class="m-text fq-a">Some publishers block automated access or require a subscription. Use paste-text or a text-based PDF when a URL cannot be read.</p></details></div><div class="fq-item"><span class="fq-line" aria-hidden="true" data-8b-motion="rule"></span><details><summary class="m-text-4 fq-q"><span>Are extracted claims ready to publish?</span><span class="fq-icon" aria-hidden="true"></span></summary><p class="m-text fq-a">No. Review each claim, exact quote, and paragraph reference before using it in a report.</p></details></div><div class="fq-item"><span class="fq-line" aria-hidden="true" data-8b-motion="rule"></span><details><summary class="m-text-4 fq-q"><span>What goes into a report?</span><span class="fq-icon" aria-hidden="true"></span></summary><p class="m-text fq-a">A situation summary, cited developments, a reviewed claim ledger, coverage differences, open questions, and a dated source list.</p></details></div><div class="fq-item"><span class="fq-line" aria-hidden="true" data-8b-motion="rule"></span><details><summary class="m-text-4 fq-q"><span>Does suggested event grouping prove articles cover the same event?</span><span class="fq-icon" aria-hidden="true"></span></summary><p class="m-text fq-a">No. Suggestions are for review. Confirm or edit the event label and article membership in the workspace.</p></details></div></div>
+</section>
+
+
+<section id="reviews" class="rv" data-8b-section="reviews">
+  <h2 class="m-text-2 rv-h"><span class="l-a">Comparison</span><span class="l-b">keeps the</span><span class="l-b">differences visible.</span></h2>
+  <ol class="rv-stack">
+    <li class="rv-sheet m-surface" style="--i:0"><img class="rv-banner" src="./images/fieldnotes-articles.png" alt=""><blockquote><p class="m-text-4 rv-quote">Where coverage<br>lines up.</p></blockquote><p class="m-text-3 rv-who"><span>AGREEMENT</span><span>See reported developments shared across articles, while keeping each source reference attached.</span></p></li>
+    <li class="rv-sheet m-surface-2" style="--i:1"><img class="rv-banner" src="./images/newspaper-detail.jpg" alt=""><blockquote><p class="m-text-4 rv-quote">Where accounts<br>diverge.</p></blockquote><p class="m-text-3 rv-who"><span>DIFFERENCES</span><span>Inspect differences in details or emphasis and open the cited article paragraphs.</span></p></li>
+    <li class="rv-sheet m-surface" style="--i:2"><img class="rv-banner" src="./images/archival-paper.jpg" alt=""><blockquote><p class="m-text-4 rv-quote">What these sources<br>do not establish.</p></blockquote><p class="m-text-3 rv-who"><span>OPEN QUESTIONS</span><span>Keep unresolved points explicit instead of treating absence as proof.</span></p></li>
+    <li class="rv-sheet m-surface-2" style="--i:3"><img class="rv-banner" src="./images/fieldnotes-claims.png" alt=""><blockquote><p class="m-text-4 rv-quote">Follow every point<br>to its source.</p></blockquote><p class="m-text-3 rv-who"><span>CITATIONS</span><span>Review the article, paragraph, and quote used for each retained claim.</span></p></li>
+  </ol>
+</section>
+
+
+<section id="contact" class="ct" data-8b-section="contact">
+  <p class="m-text-2 ct-clock"><span aria-hidden="true">(</span><span>Source</span><span class="sr-only"> to </span><span class="ct-frame"><img class="ct-frame-image" src="./images/fieldnotes-contact-mark.jpg" alt="Black-and-white still life of books, coffee, and a printed report with the Fieldnotes F mark"></span><span>Report</span><span aria-hidden="true">)</span></p>
+  <p class="m-text-3 ct-days">A research workspace · human review before export</p>
+  <div class="ct-grid"><span class="l-rule ct-rule" aria-hidden="true"></span>
+    <dl class="ct-lines">
+      <div data-8b-motion="post"><dt class="m-text-3">Sources</dt><dd class="m-text">URL · PDF · RSS · pasted text</dd></div>
+      <div data-8b-motion="post"><dt class="m-text-3">Grounding</dt><dd class="m-text">Exact quote match in code</dd></div>
+      <div data-8b-motion="post"><dt class="m-text-3">Review</dt><dd class="m-text">You approve claims before report assembly</dd></div>
+      <div data-8b-motion="post"><dt class="m-text-3">Export</dt><dd class="m-text">PDF and DOCX with source references</dd></div>
+    </dl>
+    <div class="ct-right"><h2 class="m-text-2 ct-h"><span>Start a new</span> <span class="ct-h2">research pass.</span></h2>
+      <div class="ct-form"><a class="m-btn" href="#" data-fieldnotes-action="start"><span class="m-btn__label">Start an analysis</span></a><a class="m-link" href="#" data-fieldnotes-action="workspace">Open workspace</a></div>
+      <p class="m-text-3 ct-thanks" hidden>Workspace opens locally. Backend and product flows remain unchanged.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<footer id="footer" class="ft" data-8b-section="footer">
+  <div class="ft-inner">
+    <div class="ft-top">
+      <p class="m-text-3 ft-tag">Fieldnotes<br>News analysis, with sources in view.</p>
+      <nav aria-label="Footer"><ul class="ft-links m-text">
+        <li><a class="m-link" href="#services">Capabilities</a></li><li><a class="m-link" href="#month">Workflow</a></li><li><a class="m-link" href="#clients">Sources</a></li><li><a class="m-link" href="#prices">Reports</a></li><li><a class="m-link" href="#switch">Grounding</a></li><li><a class="m-link" href="#faq">Questions</a></li><li><a class="m-link" href="#reviews">Comparison</a></li>
+      </ul></nav>
+      <ul class="ft-icons"><li><a class="m-icon" href="#" data-fieldnotes-action="start" aria-label="Start an analysis"><svg class="m-icon__glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></a></li><li><a class="m-icon" href="#" data-fieldnotes-action="workspace" aria-label="Open workspace"><svg class="m-icon__glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/></svg></a></li></ul>
+    </div>
+    <p class="m-text-2 ft-word" style="--len:10"><span class="ft-a">field</span><span class="ft-b">notes</span></p>
+    <div class="ft-bottom m-text-3"><span>© 2026 Fieldnotes · Design adapted from <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B Evenkeel</a></span><a class="m-link" href="#opening">Back to the top</a></div>
+  </div>
+  <div class="ghost m-text-2" aria-hidden="true"><span class="ghost__a">field</span><span class="ghost__b">notes</span></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"></script>
+<script data-8b-part="section-script:nav">
+(() => {
+  const nav = document.getElementById('nav');
+  const button = nav.querySelector('.nav__menu');
+  const menu = document.getElementById('menu');
+  const close = menu.querySelector('.menu__close');
+  let last = window.scrollY;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (Math.abs(y - last) < 4) return;
+    nav.classList.toggle('is-hidden', y > last && y > 140);
+    last = y;
+  }, { passive: true });
+  nav.addEventListener('focusin', () => nav.classList.remove('is-hidden'));
+  const open = () => {
+    menu.hidden = false;
+    button.setAttribute('aria-expanded', 'true');
+    window.lenis?.stop();
+    menu.querySelector('a')?.focus();
+  };
+  const shut = (focus = true) => {
+    menu.hidden = true;
+    button.setAttribute('aria-expanded', 'false');
+    window.lenis?.start();
+    if (focus) button.focus();
+  };
+  button.addEventListener('click', open);
+  close.addEventListener('click', () => shut());
+  menu.addEventListener('keydown', event => { if (event.key === 'Escape') shut(); });
+  menu.querySelectorAll('a[href^="#"]').forEach(link => link.addEventListener('click', event => {
+    const target = document.querySelector(link.getAttribute('href'));
+    if (!target) return;
+    event.preventDefault();
+    event.stopPropagation();
+    shut(false);
+    if (window.lenis) window.lenis.scrollTo(target); else target.scrollIntoView();
+  }));
+})();
+</script>
+<script data-8b-part="section-script:opening">
+(() => {
+  const level = document.querySelector('#opening .op-level');
+  if (!level || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(([entry]) => level.classList.toggle('is-paused', !entry.isIntersecting)).observe(level);
+})();
+</script>
+<script data-8b-part="section-script:contact">
+(() => {
+  document.querySelectorAll('[data-fieldnotes-action]').forEach(control => control.addEventListener('click', event => {
+    event.preventDefault();
+    const action = control.getAttribute('data-fieldnotes-action');
+    window.parent.postMessage({ type: 'fieldnotes:landing-action', action }, window.location.origin);
+  }));
+})();
+</script>
+<script data-8b-part="motion-queue">
+(() => {
+  'use strict';
+  const fonts = document.fonts ? document.fonts.ready : Promise.resolve();
+  const parsed = document.readyState === 'loading' ? new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve, { once: true })) : Promise.resolve();
+  const ready = () => Promise.all([fonts, parsed]).then(() => firsts);
+  const nextTask = () => window.scheduler?.yield?.() ?? new Promise(resolve => setTimeout(resolve));
+  const refresh = () => {
+    if (typeof window.refreshScroll === 'function') return window.refreshScroll();
+    window.ScrollTrigger?.sort(); window.ScrollTrigger?.refresh();
+  };
+  const run = (setup, name) => {
+    for (const trigger of window.ScrollTrigger?.getAll() || []) if (!trigger.end && window.ScrollTrigger.getAll().includes(trigger)) trigger.refresh(0, 1);
+    const context = window.gsap.context(() => {});
+    const log = new MutationObserver(() => {});
+    log.observe(document.documentElement, { attributes: true, attributeOldValue: true, subtree: true });
+    let failure = null, records;
+    try { context.add(() => { try { setup(); } catch (error) { failure = error; } }); }
+    finally { records = log.takeRecords(); log.disconnect(); }
+    if (!failure) return true;
+    try { context.revert(); } catch (error) { console.error(name, 'revert failed', error); }
+    for (const { target, attributeName, oldValue } of records.reverse()) {
+      const now = target.getAttribute(attributeName);
+      if (oldValue == null) { if (now != null) target.removeAttribute(attributeName); }
+      else if (now !== oldValue) target.setAttribute(attributeName, oldValue);
+    }
+    console.error(name, failure);
+    return false;
+  };
+  let firsts = Promise.resolve(), tail = null, pending = 0, lazy = null, building = 0, firstCount = 0;
+  window.motionReady = ready();
+  parsed.then(() => { if (firstCount && !tail) firsts.then(refresh); });
+  window.queueMotion = (setup, { first = false, near, id } = {}) => {
+    if (!window.gsap || typeof setup !== 'function') return;
+    const name = id || document.currentScript?.getAttribute('data-8b-part') || 'motion';
+    if (near instanceof Element && window.IntersectionObserver) {
+      const watch = new IntersectionObserver(entries => {
+        if (!entries.some(entry => entry.isIntersecting)) return;
+        watch.disconnect();
+        building++;
+        lazy = (lazy || ready()).then(nextTask).then(() => run(setup, name)).finally(() => { if (!--building) refresh(); });
+      }, { rootMargin: '100% 0px' });
+      watch.observe(near);
+      return;
+    }
+    if (first) { firstCount++; firsts = firsts.then(() => fonts).then(() => { if (!run(setup, name)) refresh(); }); }
+    else {
+      pending++;
+      tail = (tail || ready()).then(nextTask).then(() => run(setup, name))
+        .finally(() => { if (!--pending) refresh(); });
+    }
+    window.motionReady = Promise.all([firsts, tail]);
+  };
+})();
+</script>
+<script data-8b-part="page-init">
+gsap.registerPlugin(ScrollTrigger);
+function refreshScroll() {
+  ScrollTrigger.sort();
+  ScrollTrigger.refresh();
+}
+gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+  const nav = document.getElementById('nav');
+  const lenis = window.lenis = new Lenis({ lerp: 0.085, anchors: { offset: -(nav ? nav.offsetHeight : 0) } });
+  const tick = time => lenis.raf(time * 1000);
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(tick);
+  gsap.ticker.lagSmoothing(0);
+  return () => { gsap.ticker.remove(tick); gsap.ticker.lagSmoothing(500, 33); lenis.destroy(); window.lenis = null; };
+});
+</script>
+<script data-8b-part="motion">
+const effects = {
+  rule(element, vars = {}) {
+    const tall = element.offsetHeight > element.offsetWidth;
+    return gsap.fromTo(element, tall ? { scaleY: 0 } : { scaleX: 0 }, { ...(tall ? { scaleY: 1 } : { scaleX: 1 }), transformOrigin: tall ? '50% 0%' : '0% 50%', duration: 1.1, ease: 'power3.inOut', ...vars });
+  },
+  post(element, vars = {}) {
+    const side = element.dataset.post === 'right' ? 1 : -1;
+    return gsap.fromTo(element, { x: 36 * side, opacity: 0 }, { x: 0, opacity: 1, duration: 0.9, ease: 'power3.out', ...vars });
+  },
+  weigh(element, vars = {}) {
+    return gsap.fromTo(element, { fontWeight: 300 }, { fontWeight: 500, ease: 'none', ...vars });
+  }
+};
+['rule', 'post'].forEach(name => {
+  document.querySelectorAll('[data-8b-section]').forEach(section => {
+    const elements = [...section.querySelectorAll(`[data-8b-motion~="${name}"]`)];
+    if (!elements.length) return;
+    const id = `effect:${name}:${section.id}`;
+    queueMotion(() => gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+      elements.forEach((element, i) => ScrollTrigger.create({
+        id: `${id}:${i}`, trigger: element, start: 'top 90%', once: true,
+        animation: effects[name](element, { paused: true, delay: element.dataset.post === 'right' ? 0.12 : 0 })
+      }));
+    }), { first: section.getBoundingClientRect().top < innerHeight, id });
+  });
+});
+</script>
+<script data-8b-part="scene:opening">
+queueMotion(() => {
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    const section = document.getElementById('opening');
+    const two = section.querySelector('.op-two');
+    const rule = section.querySelector('.op-rule');
+    const left = section.querySelectorAll('.op-one .op-a .ln__i');
+    const right = section.querySelectorAll('.op-one .op-h1 .ln__i, .op-one .op-sub .l-b .ln__i');
+    const rows = [...section.querySelectorAll('.op-say .l-a')];
+    const tiles = section.querySelectorAll('.op-tile');
+    const para = section.querySelector('.op-para');
+    const slit = () => {
+      const width = two.clientWidth;
+      const l = rule.offsetLeft / width * 100;
+      return `inset(0% ${(100 - l - 100 / width).toFixed(3)}% 0% ${l.toFixed(3)}%)`;
+    };
+    const rise = [150, 240, 190, 280];
+    const timeline = gsap.timeline({ scrollTrigger: {
+      id: 'opening', trigger: section, start: 'top top', end: () => `+=${two.offsetTop}`, scrub: 0.6, invalidateOnRefresh: true
+    } });
+    timeline
+      .to(left, { x: () => -innerWidth * 0.08, ease: 'power2.in', duration: 0.6 }, 0)
+      .to(right, { x: () => innerWidth * 0.08, ease: 'power2.in', duration: 0.6 }, 0)
+      .fromTo(two, { clipPath: slit }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'power2.inOut', duration: 0.7 }, 0.12)
+      .fromTo(tiles, { y: i => rise[i % rise.length] }, { y: 0, ease: 'power2.out', duration: 0.62 }, 0.3)
+      .fromTo(para, { y: 70 }, { y: 0, ease: 'power2.out', duration: 0.5 }, 0.42)
+      .fromTo(rows.map(row => row.firstElementChild), { x: i => rule.offsetLeft - rows[i].offsetLeft }, { x: 0, ease: 'power3.out', duration: 0.42, stagger: 0.08 }, 0.5);
+  });
+}, { first: true, id: 'scene:opening' });
+</script>
+<script data-8b-part="scene:month">
+queueMotion(() => {
+  gsap.matchMedia().add({
+    wide: '(min-width: 701px) and (prefers-reduced-motion: no-preference)',
+    narrow: '(max-width: 700px) and (prefers-reduced-motion: no-preference)'
+  }, context => {
+    const { wide } = context.conditions;
+    const section = document.getElementById('month');
+    const board = section.querySelector('.mo-board');
+    const fill = section.querySelector('.mo-fill');
+    const marker = section.querySelector('.mo-marker');
+    const tasks = [...section.querySelectorAll('.mo-task')];
+    section.setAttribute('data-month', '');
+    const mark = progress => tasks.forEach((task, i) => task.classList.toggle('is-on', progress >= i / tasks.length + 0.012));
+    const timeline = gsap.timeline({
+      onUpdate() { mark(this.progress()); },
+      scrollTrigger: { id: 'month', trigger: section, start: 'top top', end: 'bottom bottom', scrub: 0.5, invalidateOnRefresh: true }
+    });
+    timeline
+      .fromTo(fill, wide ? { scaleX: 0 } : { scaleY: 0 }, wide ? { scaleX: 1, ease: 'none', duration: 1 } : { scaleY: 1, ease: 'none', duration: 1 }, 0)
+      .fromTo(marker, wide ? { x: () => -board.clientWidth } : { y: () => -board.clientHeight }, wide ? { x: 0, ease: 'none', duration: 1 } : { y: 0, ease: 'none', duration: 1 }, 0);
+    mark(timeline.progress());
+    return () => { section.removeAttribute('data-month'); tasks.forEach(task => task.classList.remove('is-on')); };
+  });
+}, { id: 'scene:month' });
+</script>
+<script data-8b-part="scene:clients">
+queueMotion(() => {
+  gsap.matchMedia().add({
+    wide: '(min-width: 701px) and (prefers-reduced-motion: no-preference)',
+    narrow: '(max-width: 700px) and (prefers-reduced-motion: no-preference)'
+  }, context => {
+    const { wide } = context.conditions;
+    const section = document.getElementById('clients');
+    const title = section.querySelector('.cl-title');
+    const globe = section.querySelector('.cl-globe');
+    const a = section.querySelector('.cl-half--a');
+    const b = section.querySelector('.cl-half--b');
+    const gap = () => parseFloat(getComputedStyle(title).fontSize) * 0.26;
+    const together = () => {
+      const cx = title.clientWidth / 2;
+      if (wide) {
+        const start = cx - (a.offsetWidth + gap() + b.offsetWidth) / 2;
+        return { ax: start - a.offsetLeft, bx: start + a.offsetWidth + gap() - b.offsetLeft, ay: 0, by: 0 };
+      }
+      const cy = title.clientHeight / 2;
+      return { ax: cx - a.offsetWidth / 2 - a.offsetLeft, bx: cx - b.offsetWidth / 2 - b.offsetLeft, ay: cy - a.offsetHeight - a.offsetTop, by: cy - b.offsetTop };
+    };
+    const timeline = gsap.timeline({ scrollTrigger: {
+      id: 'clients', trigger: section, start: 'top top', end: 'bottom bottom', scrub: 0.8, invalidateOnRefresh: true
+    } });
+    timeline
+      .fromTo(globe, { y: () => innerHeight * 0.8 }, { y: 0, ease: 'power2.out', duration: 0.5 }, 0)
+      .fromTo(globe, { rotationY: -330, rotationX: 22 }, { rotationY: 0, rotationX: 0, ease: 'power1.out', duration: 1 }, 0)
+      .fromTo(a, { x: () => together().ax, y: () => together().ay }, { x: 0, y: 0, ease: 'power2.inOut', duration: 0.42 }, 0.1)
+      .fromTo(b, { x: () => together().bx, y: () => together().by }, { x: 0, y: 0, ease: 'power2.inOut', duration: 0.42 }, 0.1);
+  });
+}, { id: 'scene:clients' });
+</script>
+<script data-8b-part="scene:switch">
+queueMotion(() => {
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    const section = document.getElementById('switch');
+    const tiles = [...section.querySelectorAll('.sw-tile')];
+    section.setAttribute('data-switch', '');
+    const timeline = gsap.timeline({
+      onUpdate() { const p = this.progress(); tiles.forEach((tile, i) => tile.classList.toggle('is-done', p >= (i + 1) / tiles.length - 0.03)); },
+      scrollTrigger: { id: 'switch', trigger: section, start: 'top top', end: 'bottom bottom', scrub: 0.4 }
+    });
+    tiles.forEach((tile, i) => timeline.fromTo(tile.querySelector('.sw-ring__arc'), { strokeDashoffset: 1 }, { strokeDashoffset: 0, ease: 'none', duration: 1 }, i));
+    return () => { section.removeAttribute('data-switch'); tiles.forEach(tile => tile.classList.remove('is-done')); };
+  });
+}, { id: 'scene:switch' });
+</script>
+<script data-8b-part="scene:team">
+queueMotion(() => {
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    const section = document.getElementById('team');
+    const row = section.querySelector('.tm-row');
+    const cards = [...row.querySelectorAll('.tm-card')];
+    const tilt = [-7, 5, -3, 8, -5, 3];
+    const middle = (cards.length - 1) / 2;
+    const timeline = gsap.timeline({ scrollTrigger: {
+      id: 'team', trigger: row, start: 'top 92%', end: 'center 52%', scrub: 0.6, invalidateOnRefresh: true
+    } });
+    cards.forEach((card, i) => timeline.fromTo(card, {
+      x: () => row.clientWidth / 2 - (card.offsetLeft + card.offsetWidth / 2) + (i - middle) * 16,
+      y: () => row.clientHeight / 2 - (card.offsetTop + card.offsetHeight / 2) + (i % 2 ? -12 : 12),
+      rotation: () => tilt[i % tilt.length]
+    }, { x: 0, y: 0, rotation: 0, ease: 'power2.inOut', duration: 1 }, i * 0.08));
+  });
+}, { id: 'scene:team' });
+</script>
+<script data-8b-part="scene:principle">
+queueMotion(() => {
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    const section = document.getElementById('principle');
+    const lines = [...section.querySelectorAll('.pc-l')];
+    lines.forEach((line, i) => effects.weigh(line, { scrollTrigger: {
+      id: `principle:l${i}`, trigger: line, start: 'top 92%', end: 'top 46%', scrub: 0.3
+    } }));
+    const last = lines[lines.length - 1];
+    gsap.fromTo(section.querySelector('.pc-dot'), { scale: 0, transformOrigin: '50% 80%' }, { scale: 1, ease: 'back.out(3)', transformOrigin: '50% 80%', scrollTrigger: {
+      id: 'principle:dot', trigger: last, start: 'top 62%', end: 'top 46%', scrub: 0.3
+    } });
+  });
+}, { id: 'scene:principle' });
+</script>
+<script data-8b-part="scene:reviews">
+queueMotion(() => {
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    const section = document.getElementById('reviews');
+    const stack = section.querySelector('.rv-stack');
+    const sheets = [...stack.querySelectorAll('.rv-sheet')];
+    const flowTop = index => sheets.slice(0, index).reduce((sum, sheet) => sum + sheet.offsetHeight + parseFloat(getComputedStyle(sheet).marginBottom), 0);
+    sheets.slice(0, -1).forEach((sheet, i) => {
+      const next = sheets[i + 1];
+      gsap.fromTo(sheet, { scale: 1, transformOrigin: '50% 0%' }, { scale: 0.92, ease: 'none', transformOrigin: '50% 0%', scrollTrigger: {
+        id: `reviews:s${i}`, trigger: stack, scrub: true, invalidateOnRefresh: true,
+        start: () => `top+=${flowTop(i + 1)} bottom`,
+        end: () => `top+=${flowTop(i + 1)} ${parseFloat(getComputedStyle(next).top) || 0}px`
+      } });
+    });
+  });
+}, { id: 'scene:reviews' });
+</script>
+<script data-8b-part="scene:footer">
+queueMotion(() => {
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    const footer = document.getElementById('footer');
+    const word = footer.querySelector('.ft-word');
+    const halves = [footer.querySelector('.ft-a'), footer.querySelector('.ft-b')];
+    const ghosts = [footer.querySelector('.ghost__a'), footer.querySelector('.ghost__b')];
+    const ratio = () => parseFloat(getComputedStyle(ghosts[0]).fontSize) / parseFloat(getComputedStyle(word).fontSize);
+    gsap.timeline({ scrollTrigger: {
+      id: 'footer', trigger: word, start: 'top bottom', end: () => ScrollTrigger.maxScroll(window), scrub: 0.6, invalidateOnRefresh: true
+    } })
+      .to(ghosts, { yPercent: 130, ease: 'power2.in', duration: 0.35 }, 0)
+      .fromTo(halves[0], { scale: ratio, transformOrigin: '0% 100%' }, { scale: 1, transformOrigin: '0% 100%', ease: 'power2.inOut', duration: 0.75 }, 0.25)
+      .fromTo(halves[1], { scale: ratio, transformOrigin: '100% 100%' }, { scale: 1, transformOrigin: '100% 100%', ease: 'power2.inOut', duration: 0.75 }, 0.25);
+  });
+}, { id: 'scene:footer' });
+</script>
+</body>
+</html>

@@ -1,0 +1,828 @@
+{
+  "draft_status": "AI-generated candidate source metadata; not the canonical human-labeled golden set",
+  "source_shared_gemini_url": "https://share.gemini.google/0HujLZE5cEPH",
+  "retrieved_at": "2026-11-26",
+  "human_labeled": false,
+  "events": [
+    {
+      "event_id": "evt-01",
+      "title": "India's Chandrayaan-3 Moon South Pole Landing (Aug 23, 2023)",
+      "articles": [
+        {
+          "article_id": "evt-01-art-01",
+          "title": "India lands spacecraft near south pole of moon in historic first",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "23 Aug 2023",
+          "url": "https://www.theguardian.com/science/2023/aug/23/india-chandrayaan-3-moon-landing-mission"
+        },
+        {
+          "article_id": "evt-01-art-02",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "PBS News",
+          "published_at_as_reported": "Aug 23, 2023",
+          "url": "https://www.pbs.org/newshour/show/the-significance-of-indias-successful-landing-on-the-moons-south-pole"
+        },
+        {
+          "article_id": "evt-01-art-03",
+          "title": "India's Chandrayaan-3 moon mission makes history after landing near lunar south polar region",
+          "outlet": "CBS News",
+          "published_at_as_reported": "[Not explicitly dated in header; embedded ISRO post dated Aug 23, 2023]",
+          "url": "https://www.cbsnews.com/news/india-moon-landing-mission-chandrayaan-3-success/"
+        },
+        {
+          "article_id": "evt-01-art-04",
+          "title": "India basks in pride as its lunar rover takes a walk on the moon",
+          "outlet": "CBC News",
+          "published_at_as_reported": "Aug 24, 2023",
+          "url": "https://www.cbc.ca/news/world/india-lunar-landing-1.6946142"
+        },
+        {
+          "article_id": "evt-01-art-05",
+          "title": "India's moon rover confirms sulfur and detects several other elements near the lunar south pole",
+          "outlet": "AP News",
+          "published_at_as_reported": "Aug 29, 2023 (Updated)",
+          "url": "https://apnews.com/article/indias-moon-mission-finds-chemicals-a0f5b3c91fd71c2a3ae573d4048a5d05"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-02",
+      "title": "COP28 Climate Agreement to Transition Away from Fossil Fuels (Dec 13, 2023)",
+      "articles": [
+        {
+          "article_id": "evt-02-art-01",
+          "title": "Cop28 landmark deal agreed to 'transition away' from fossil fuels",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "[Not printed in header; URL indicates 13 Dec 2023]",
+          "url": "https://www.theguardian.com/environment/2023/dec/13/cop28-landmark-deal-agreed-to-transition-away-from-fossil-fuels"
+        },
+        {
+          "article_id": "evt-02-art-02",
+          "title": "COP28 reaches groundbreaking climate deal in Dubai calling for 'transitioning away from fossil fuels'",
+          "outlet": "CBC News",
+          "published_at_as_reported": "Dec 12, 2023 (Updated Dec 13, 2023)",
+          "url": "https://www.cbc.ca/news/climate/bakx-cop28-climate-deal-1.7056812"
+        },
+        {
+          "article_id": "evt-02-art-03",
+          "title": "COP28 climate summit OK's controversial pact that gathering's leader calls \"historic\"",
+          "outlet": "CBS News",
+          "published_at_as_reported": "[Not specified in source]",
+          "url": "https://www.cbsnews.com/news/cop28-climate-summit-oks-controversial-historic-pact-climate-change/"
+        },
+        {
+          "article_id": "evt-02-art-04",
+          "title": "COP28 decision to “transition away” from fossil fuels is hailed as milestone but loopholes are decried",
+          "outlet": "The BMJ",
+          "published_at_as_reported": "13 December 2023",
+          "url": "https://www.bmj.com/content/383/bmj.p2941"
+        },
+        {
+          "article_id": "evt-02-art-05",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "AP News",
+          "published_at_as_reported": "[Not specified in source]",
+          "url": "https://apnews.com/article/climate-change-cop28-promises-pledges-crisis-paris-agreement-219044e56382becb25383c0b3125b5b2"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-03",
+      "title": "CrowdStrike Global IT Outage (Jul 19, 2024)",
+      "articles": [
+        {
+          "article_id": "evt-03-art-01",
+          "title": "Microsoft outages caused by CrowdStrike software glitch paralyze airlines, other businesses. Here's what to know.",
+          "outlet": "CBS News",
+          "published_at_as_reported": "July 20, 2024 (Updated)",
+          "url": "https://www.cbsnews.com/news/microsoft-internet-outages-reported-worldwide/"
+        },
+        {
+          "article_id": "evt-03-art-02",
+          "title": "Chaos as airlines around the world hit by IT outage",
+          "outlet": "Al Jazeera",
+          "published_at_as_reported": "19 Jul 2024",
+          "url": "https://www.aljazeera.com/economy/2024/7/19/chaos-as-airlines-around-the-world-hit-by-it-outage"
+        },
+        {
+          "article_id": "evt-03-art-03",
+          "title": "What is CrowdStrike, and how did it cause a global Windows outage?",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "[Not printed in header; photo/URL dated 19 Jul 2024]",
+          "url": "https://www.theguardian.com/technology/article/2024/jul/19/what-is-crowdstrike-microsoft-windows-outage"
+        },
+        {
+          "article_id": "evt-03-art-04",
+          "title": "Be warned: After global tech outage, phishing schemes and scammers may try to exploit you",
+          "outlet": "CBC News",
+          "published_at_as_reported": "Jul 20, 2024",
+          "url": "https://www.cbc.ca/news/world/cyberstrike-worldwide-outage-1.7270412"
+        },
+        {
+          "article_id": "evt-03-art-05",
+          "title": "Small businesses grapple with global tech outages created by CrowdStrike",
+          "outlet": "AP News",
+          "published_at_as_reported": "[Not printed in header; photo captions dated July 19, 2024]",
+          "url": "https://apnews.com/article/microsoft-crowdstrike-small-businesses-ad1e4f964d1560d50d08564cce9513d7"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-04",
+      "title": "Collapse of Baltimore's Francis Scott Key Bridge (Mar 26, 2024)",
+      "articles": [
+        {
+          "article_id": "evt-04-art-01",
+          "title": "Prosecutors file criminal charge against cargo ship Dali's chief engineer",
+          "outlet": "AP News",
+          "published_at_as_reported": "June 19, 2026 (Updated)",
+          "url": "https://apnews.com/article/baltimore-key-bridge-collapse-criminal-charge-deal-459f4248e19fc40e36837f76a25ee367"
+        },
+        {
+          "article_id": "evt-04-art-02",
+          "title": "A timeline of the Baltimore Key Bridge collapse that killed 6 people",
+          "outlet": "CBS Baltimore / CBS News",
+          "published_at_as_reported": "[Not specified in source; timeline spans through May 12, 2026]",
+          "url": "https://www.cbsnews.com/baltimore/news/timeline-maryland-baltimore-key-bridge-collapse-killed-6-people/"
+        },
+        {
+          "article_id": "evt-04-art-03",
+          "title": "Baltimore bridge collapse: crew members from ship still held by US two years on",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "29 Jan 2026",
+          "url": "https://www.theguardian.com/environment/2026/jan/29/baltimore-francis-stock-key-bridge-collapse-crew-members-mv-dali-ship-still-held-by-us"
+        },
+        {
+          "article_id": "evt-04-art-04",
+          "title": "Bridge failures can cause major disruptions. How do agencies plan for disaster?",
+          "outlet": "PBS News (republished from The Conversation)",
+          "published_at_as_reported": "Mar 26, 2024",
+          "url": "https://www.pbs.org/newshour/science/how-bridge-collapses-other-disasters-test-transportation-agency-emergency-plans"
+        },
+        {
+          "article_id": "evt-04-art-05",
+          "title": "Baltimore bridge collapse news: Francis Scott Key Bridge collapse in Baltimore, Vehicles fall in water after ship strikes bridge",
+          "outlet": "Times of India",
+          "published_at_as_reported": "March 26, 2024",
+          "url": "https://timesofindia.indiatimes.com/world/us/francis-scott-key-bridge-collapse-in-baltimore-vehicles-fall-in-water-after-ship-strikes-bridge/articleshow/108783798.cms"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-05",
+      "title": "Collapse of Silicon Valley Bank (Mar 10, 2023)",
+      "articles": [
+        {
+          "article_id": "evt-05-art-01",
+          "title": "Regulators take over Silicon Valley Bank",
+          "outlet": "Banking Dive",
+          "published_at_as_reported": "March 10, 2023",
+          "url": "https://www.bankingdive.com/news/silicon-valley-bank-buyer-liquidity-issues-spook-startup-sector-greg-becker/644715/"
+        },
+        {
+          "article_id": "evt-05-art-02",
+          "title": "Silicon Valley Bank seized by US FDIC as depositors pull cash",
+          "outlet": "Al Jazeera",
+          "published_at_as_reported": "10 Mar 2023",
+          "url": "https://www.aljazeera.com/economy/2023/3/10/silicon-valley-bank-seized-by-fdic-as-depositors-pull-cash"
+        },
+        {
+          "article_id": "evt-05-art-03",
+          "title": "Why did Silicon Valley Bank fail?",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "10 Mar 2023",
+          "url": "https://www.theguardian.com/us-news/2023/mar/10/silicon-valley-bank-collapse-explainer"
+        },
+        {
+          "article_id": "evt-05-art-04",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "PBS News",
+          "published_at_as_reported": "[Not printed in header; photo dated March 13, 2023]",
+          "url": "https://www.pbs.org/newshour/economy/what-to-know-about-the-silicon-valley-bank-collapse"
+        },
+        {
+          "article_id": "evt-05-art-05",
+          "title": "U.S. government steps in to shore up deposits at Silicon Valley Bank and another failed institution",
+          "outlet": "CBS News",
+          "published_at_as_reported": "[Not specified in source]",
+          "url": "https://www.cbsnews.com/news/silicon-valley-bank-deposits-guaranteed-signature-bank-federal-reserve-fdic/"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-06",
+      "title": "Implosion of OceanGate's Titan Submersible (Jun 18, 2023)",
+      "articles": [
+        {
+          "article_id": "evt-06-art-01",
+          "title": "OceanGate suspends operations after Titan submersible implosion",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "6 Jul 2023",
+          "url": "https://www.theguardian.com/world/2023/jul/06/oceangate-suspends-operations-titan-submersible"
+        },
+        {
+          "article_id": "evt-06-art-02",
+          "title": "Doomed Titan sub's window was \"on the path of failure\" and its hull showed signs of flaws, engineers testify",
+          "outlet": "CBS News",
+          "published_at_as_reported": "[Not specified in source]",
+          "url": "https://www.cbsnews.com/news/titan-sub-implosion-window-on-the-path-of-failure-engineer-testimony/"
+        },
+        {
+          "article_id": "evt-06-art-03",
+          "title": "Deadly Titan implosion en route to Titanic ‘preventable’: US Coast Guard",
+          "outlet": "Al Jazeera",
+          "published_at_as_reported": "5 Aug 2025",
+          "url": "https://www.aljazeera.com/news/2025/8/5/titan-failure-that-killed-5-en-route-to-titanic-preventable-says-report"
+        },
+        {
+          "article_id": "evt-06-art-04",
+          "title": "NTSB blames faulty engineering for implosion of Titan submersible",
+          "outlet": "CBC News",
+          "published_at_as_reported": "Oct 15, 2025",
+          "url": "https://www.cbc.ca/news/world/titan-submersible-ntsb-final-report-9.6939844"
+        },
+        {
+          "article_id": "evt-06-art-05",
+          "title": "Titan submersible disaster that killed 5 on way to Titanic ruins was preventable, Coast Guard says",
+          "outlet": "PBS News",
+          "published_at_as_reported": "[Not specified in source]",
+          "url": "https://www.pbs.org/newshour/science/titan-submersible-disaster-that-killed-5-on-way-to-titanic-ruins-was-preventable-coast-guard-says"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-07",
+      "title": "Türkiye–Syria Earthquakes (Feb 6, 2023)",
+      "articles": [
+        {
+          "article_id": "evt-07-art-01",
+          "title": "[Disaster overview portal: Türkiye–Syria Earthquake]",
+          "outlet": "ReliefWeb / UN OCHA (Humanitarian portal, not a news outlet)",
+          "published_at_as_reported": "2023–2024 updates (cited Mar 23, 2023 & Feb 7, 2024)",
+          "url": "https://reliefweb.int/disaster/eq-2023-000015-tur"
+        },
+        {
+          "article_id": "evt-07-art-02",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "APM Research Lab (Public media data/research unit)",
+          "published_at_as_reported": "[Not printed in header; data accessed Mar 8, 2023]",
+          "url": "https://www.apmresearchlab.org/2023-earthquake-turkey-data-in-context"
+        },
+        {
+          "article_id": "evt-07-art-03",
+          "title": "[Collection portal: Türkiye–Syria Earthquakes 2023]",
+          "outlet": "PreventionWeb (UNDRR portal, not a news outlet)",
+          "published_at_as_reported": "[Not specified in source]",
+          "url": "https://www.preventionweb.net/collections/turkiye-syria-earthquakes-2023"
+        },
+        {
+          "article_id": "evt-07-art-04",
+          "title": "[Disaster profile: 2023 Turkey-Syria Earthquake]",
+          "outlet": "Center for Disaster Philanthropy (Nonprofit resource, not a news outlet)",
+          "published_at_as_reported": "[Not specified in source]",
+          "url": "https://disasterphilanthropy.org/disasters/2023-turkey-syria-earthquake/"
+        },
+        {
+          "article_id": "evt-07-art-05",
+          "title": "Türkiye (Turkey) and Syria earthquake 2023: a year on",
+          "outlet": "British Red Cross (Humanitarian charity story, not a news outlet)",
+          "published_at_as_reported": "July 15, 2025 (Last updated)",
+          "url": "https://www.redcross.org.uk/stories/disasters-and-emergencies/world/turkey-syria-earthquake"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-08",
+      "title": "ICC Arrest Warrant for Vladimir Putin (Mar 17, 2023)",
+      "articles": [
+        {
+          "article_id": "evt-08-art-01",
+          "title": "ICC issues Putin arrest warrant on Ukraine war crime allegations",
+          "outlet": "Al Jazeera",
+          "published_at_as_reported": "17 Mar 2023",
+          "url": "https://www.aljazeera.com/news/2023/3/17/icc-issues-arrest-warrant-for-russias-putin-over-ukraine-crimes"
+        },
+        {
+          "article_id": "evt-08-art-02",
+          "title": "International Criminal Court issues arrest warrant for Putin over war crimes in Ukraine",
+          "outlet": "CBC News",
+          "published_at_as_reported": "Mar 17, 2023",
+          "url": "https://www.cbc.ca/news/world/putin-war-crimes-arrest-warrant-icc-1.6782182"
+        },
+        {
+          "article_id": "evt-08-art-03",
+          "title": "Citing War Crimes in Ukraine, International Criminal Court Issues Arrest Warrant for Putin",
+          "outlet": "PBS FRONTLINE",
+          "published_at_as_reported": "March 17, 2023",
+          "url": "https://www.pbs.org/wgbh/frontline/article/putin-icc-arrest-warrant-war-crimes-ukraine/"
+        },
+        {
+          "article_id": "evt-08-art-04",
+          "title": "Putin's alleged war crimes: who are the Ukrainian children being taken by Russia?",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "17 Mar 2023",
+          "url": "https://www.theguardian.com/world/2023/mar/17/vladimir-putin-war-crimes-icc-arrest-warrant-ukraine-children"
+        },
+        {
+          "article_id": "evt-08-art-05",
+          "title": "War-crimes warrant for Putin could complicate Ukraine peace",
+          "outlet": "AP News",
+          "published_at_as_reported": "[Not explicitly dated in header]",
+          "url": "https://apnews.com/article/putin-arrest-warrant-ukraine-war-crimes-court-93bfa0eb81dd2abe5edb008b78df568d"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-09",
+      "title": "Donald Trump Convicted on 34 Felony Counts in New York (May 30, 2024)",
+      "articles": [
+        {
+          "article_id": "evt-09-art-01",
+          "title": "Trump guilty in \"hush money\" trial as jury hands down verdict on felony charges",
+          "outlet": "CBS News",
+          "published_at_as_reported": "May 31, 2024",
+          "url": "https://www.cbsnews.com/live-updates/trump-trial-verdict-jury/"
+        },
+        {
+          "article_id": "evt-09-art-02",
+          "title": "Trump's conviction on all 34 counts is a full-blown victory for DA Alvin Bragg",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "[Not printed in header; URL indicates 30 May 2024]",
+          "url": "https://www.theguardian.com/us-news/article/2024/may/30/trump-verdict-prosecutor-win"
+        },
+        {
+          "article_id": "evt-09-art-03",
+          "title": "WATCH: Trump found guilty in hush money trial. What happens now?",
+          "outlet": "PBS News",
+          "published_at_as_reported": "May 31, 2024",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-trump-found-guilty-in-hush-money-trial-what-happens-now"
+        },
+        {
+          "article_id": "evt-09-art-04",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "AP News",
+          "published_at_as_reported": "[Not specified in source; appellate follow-up]",
+          "url": "https://apnews.com/article/trump-hush-money-appeal-immunity-85d97732018b716f4fe87a554698ec02"
+        },
+        {
+          "article_id": "evt-09-art-05",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "Al Jazeera",
+          "published_at_as_reported": "[Not printed in header; URL indicates Nov 24, 2026]",
+          "url": "https://www.aljazeera.com/news/2026/11/24/appeals-court-renews-trump-bid-for-federal-jurisdiction-in-hush-money-case"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-10",
+      "title": "Assassination Attempt on Donald Trump in Butler, PA (Jul 13, 2024)",
+      "articles": [
+        {
+          "article_id": "evt-10-art-01",
+          "title": "What we know about the shooting at a Donald Trump rally",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "14 Jul 2024",
+          "url": "https://www.theguardian.com/us-news/article/2024/jul/13/shots-fired-donald-trump-rally"
+        },
+        {
+          "article_id": "evt-10-art-02",
+          "title": "What happened during and after the attempted assassination of Donald Trump",
+          "outlet": "PBS News",
+          "published_at_as_reported": "Jul 14, 2024",
+          "url": "https://www.pbs.org/newshour/show/what-happened-during-and-after-the-attempted-assassination-of-donald-trump"
+        },
+        {
+          "article_id": "evt-10-art-03",
+          "title": "Trump assassination attempt likely result of security \"breakdown,\" former Secret Service supervisor says",
+          "outlet": "CBS Boston / CBS News",
+          "published_at_as_reported": "July 15, 2024 (Updated)",
+          "url": "https://www.cbsnews.com/boston/news/trump-assassination-attempt-butler-pennsylvania-secret-service/"
+        },
+        {
+          "article_id": "evt-10-art-04",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "CBC News",
+          "published_at_as_reported": "Jul 13, 2025",
+          "url": "https://www.cbc.ca/news/world/trump-assassination-changes-secret-service-1.7583946"
+        },
+        {
+          "article_id": "evt-10-art-05",
+          "title": "Man who was shot during 2024 Trump campaign rally in Butler, Pennsylvania, has died",
+          "outlet": "AP News",
+          "published_at_as_reported": "September 24, 2026 (Updated)",
+          "url": "https://apnews.com/article/james-copenhaver-trump-rally-butler-dies-00866b37ad8db967b4ebf6582c756bcd"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-11",
+      "title": "Fall of Bashar al-Assad's Regime in Syria (Dec 8, 2024)",
+      "articles": [
+        {
+          "article_id": "evt-11-art-01",
+          "title": "Syrians celebrate fall of Bashar al-Assad after five decades of dynastic rule",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "8 Dec 2024",
+          "url": "https://www.theguardian.com/world/2024/dec/08/syrians-celebrate-fall-of-bashar-al-assad-after-five-decades-of-dynastic-rule"
+        },
+        {
+          "article_id": "evt-11-art-02",
+          "title": "Syrians elated but anxious as they pore over ousted Assad's palace",
+          "outlet": "CBS News",
+          "published_at_as_reported": "December 10, 2024",
+          "url": "https://www.cbsnews.com/news/syria-assad-damascus-presidential-palace/"
+        },
+        {
+          "article_id": "evt-11-art-03",
+          "title": "Who Is the Rebel Leader Who Ousted Assad?",
+          "outlet": "PBS FRONTLINE",
+          "published_at_as_reported": "December 13, 2024",
+          "url": "https://www.pbs.org/wgbh/frontline/podcast/dispatch/who-is-the-rebel-leader-who-ousted-assad/"
+        },
+        {
+          "article_id": "evt-11-art-04",
+          "title": "Former Syrian leader Bashar al-Assad says departure to Russia wasn't planned",
+          "outlet": "CBC News",
+          "published_at_as_reported": "December 16, 2024",
+          "url": "https://www.cbc.ca/lite/story/1.7411333"
+        },
+        {
+          "article_id": "evt-11-art-05",
+          "title": "Updates: Syria marks one year since fall of Bashar al-Assad",
+          "outlet": "Al Jazeera",
+          "published_at_as_reported": "8 Dec 2025",
+          "url": "https://www.aljazeera.com/news/liveblog/2025/12/8/live-syria-marks-one-year-since-fall-of-bashar-al-assad"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-12",
+      "title": "European Parliament Approves EU Artificial Intelligence Act (Mar 13, 2024)",
+      "articles": [
+        {
+          "article_id": "evt-12-art-01",
+          "title": "EU parliament greenlights landmark artificial intelligence regulations",
+          "outlet": "Al Jazeera",
+          "published_at_as_reported": "13 Mar 2024",
+          "url": "https://www.aljazeera.com/news/2024/3/13/eu-parliament-greenlights-landmark-artificial-intelligence-regulations"
+        },
+        {
+          "article_id": "evt-12-art-02",
+          "title": "Europe's world-first AI rules get final approval from lawmakers. Here's what happens next",
+          "outlet": "PBS News",
+          "published_at_as_reported": "Mar 13, 2024",
+          "url": "https://www.pbs.org/newshour/world/europes-world-first-ai-rules-get-final-approval-from-lawmakers-heres-what-happens-next"
+        },
+        {
+          "article_id": "evt-12-art-03",
+          "title": "Europe's world-first AI rules get final approval from lawmakers. Here's what happens next",
+          "outlet": "AP News",
+          "published_at_as_reported": "[Not printed in header; photo captions dated Wednesday, March 13, 2024]",
+          "url": "https://apnews.com/article/ai-act-european-union-chatbots-155157e2be2e42d0f1acca33983d8c82"
+        },
+        {
+          "article_id": "evt-12-art-04",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "CBC News",
+          "published_at_as_reported": "[Not specified in source]",
+          "url": "https://www.cbc.ca/news/canada/calgary/albert-province-artificial-intelligence-regulations-1.7145925"
+        },
+        {
+          "article_id": "evt-12-art-05",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "CBS News",
+          "published_at_as_reported": "[Not specified in source]",
+          "url": "https://www.cbsnews.com/news/princess-kate-middleton-photo-scandal-ai-sense-of-shared-reality-being-eroded/"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-13",
+      "title": "Death of Queen Elizabeth II at Balmoral (Sep 8, 2022)",
+      "articles": [
+        {
+          "article_id": "evt-13-art-01",
+          "title": "Queen Elizabeth II, Britain's longest-reigning monarch, dies aged 96",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "[Not printed in header; URL indicates 8 Sep 2022]",
+          "url": "https://www.theguardian.com/uk-news/2022/sep/08/queen-elizabeth-ii-britains-longest-reigning-monarch-dies-aged-96"
+        },
+        {
+          "article_id": "evt-13-art-02",
+          "title": "UK's Queen Elizabeth II has died at the age of 96",
+          "outlet": "Al Jazeera",
+          "published_at_as_reported": "8 Sep 2022",
+          "url": "https://www.aljazeera.com/news/2022/9/8/hold-uks-queen-elizabeth-ii-dies-after-70-year-reign"
+        },
+        {
+          "article_id": "evt-13-art-03",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "AP News",
+          "published_at_as_reported": "September 8, 2022",
+          "url": "https://apnews.com/article/queen-elizabeth-ii-remembrance-8013aa054b8d3dc0dbda80ebda2cea41"
+        },
+        {
+          "article_id": "evt-13-art-04",
+          "title": "Royal Family members 'mourn profoundly' the death of mother and monarch Queen Elizabeth",
+          "outlet": "CBC News",
+          "published_at_as_reported": "Sep 08, 2022",
+          "url": "https://www.cbc.ca/news/world/queen-elizabeth-under-medical-supervision-1.6575695"
+        },
+        {
+          "article_id": "evt-13-art-05",
+          "title": "WATCH: British Prime Minister Liz Truss marks Queen Elizabeth II's death",
+          "outlet": "PBS News",
+          "published_at_as_reported": "Sep 8, 2022",
+          "url": "https://www.pbs.org/newshour/world/watch-live-british-prime-minister-liz-truss-gives-remarks-following-the-death-of-queen-elizabeth-ii"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-14",
+      "title": "Finland Joins NATO as 31st Member (Apr 4, 2023)",
+      "articles": [
+        {
+          "article_id": "evt-14-art-01",
+          "title": "Finland becomes 31st member of Nato in Brussels ceremony",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "4 Apr 2023",
+          "url": "https://www.theguardian.com/world/2023/apr/04/finland-nato-member-brussels-ceremony"
+        },
+        {
+          "article_id": "evt-14-art-02",
+          "title": "'More united than ever': NATO officially welcomes Finland into fold",
+          "outlet": "CBC News",
+          "published_at_as_reported": "Apr 04, 2023",
+          "url": "https://www.cbc.ca/news/world/finland-nato-ceremony-1.6800580"
+        },
+        {
+          "article_id": "evt-14-art-03",
+          "title": "As Finland gets NATO membership, here's what it means and why it matters",
+          "outlet": "CBS News",
+          "published_at_as_reported": "April 4, 2023 (Updated)",
+          "url": "https://www.cbsnews.com/news/nato-finland-membership-today-why-it-matters-russia-war-ukraine/"
+        },
+        {
+          "article_id": "evt-14-art-04",
+          "title": "Finland joins NATO, dealing major blow to Russia for Ukraine invasion (full title verified via related link)",
+          "outlet": "PBS News",
+          "published_at_as_reported": "Apr 4, 2023",
+          "url": "https://www.pbs.org/newshour/world/finland-joins-nato-dealing-major-blow-to-russia-for-ukraine-invasion"
+        },
+        {
+          "article_id": "evt-14-art-05",
+          "title": "Russia-Ukraine updates: Finland becomes 31st NATO member",
+          "outlet": "Al Jazeera",
+          "published_at_as_reported": "4 Apr 2023",
+          "url": "https://www.aljazeera.com/news/liveblog/2023/4/4/russia-ukraine-live-news-ukraine-shoots-down-14-drones-overnight"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-15",
+      "title": "Death of Pope Francis at Age 88 (Apr 21, 2025)",
+      "articles": [
+        {
+          "article_id": "evt-15-art-01",
+          "title": "Pope Francis, groundbreaking Jesuit pontiff, dies aged 88",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "[Not printed in header; URL indicates 21 Apr 2025]",
+          "url": "https://www.theguardian.com/world/2025/apr/21/pope-francis-dies"
+        },
+        {
+          "article_id": "evt-15-art-02",
+          "title": "Pope Francis, charismatic reformer and disruptor, is dead at 88",
+          "outlet": "Religion News Service",
+          "published_at_as_reported": "April 21, 2025",
+          "url": "https://religionnews.com/2025/04/21/pope-francis-obit/"
+        },
+        {
+          "article_id": "evt-15-art-03",
+          "title": "Pope Francis, first Latin American and Jesuit to lead Catholic Church, dies at 88",
+          "outlet": "Courthouse News Service",
+          "published_at_as_reported": "April 21, 2025",
+          "url": "https://www.courthousenews.com/pope-francis-first-latin-american-and-jesuit-to-lead-catholic-church-dies-at-88/"
+        },
+        {
+          "article_id": "evt-15-art-04",
+          "title": "Pope Francis dies April 21 at age 88",
+          "outlet": "St. Louis Review",
+          "published_at_as_reported": "April 21, 2025",
+          "url": "https://www.stlouisreview.com/story/pope-francis-dies-april-21-at-age-88/"
+        },
+        {
+          "article_id": "evt-15-art-05",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "ThePrint",
+          "published_at_as_reported": "[Not specified in source]",
+          "url": "https://theprint.in/feature/what-does-pope-francis-diary-reveal-visions-of-the-devil-gates-of-hell-the-lords-presence/3108449/"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-16",
+      "title": "DeepSeek Release & Nvidia's Record Stock Plunge (Jan 27, 2025)",
+      "articles": [
+        {
+          "article_id": "evt-16-art-01",
+          "title": "Tech billionaires lost almost $100bn in stock market selloff sparked by DeepSeek",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "[Not printed in header; URL indicates 28 Jan 2025]",
+          "url": "https://www.theguardian.com/technology/2025/jan/28/deepseek-selloff"
+        },
+        {
+          "article_id": "evt-16-art-02",
+          "title": "Nvidia plunges 18% and tech stocks slide as China's DeepSeek spooks investors",
+          "outlet": "Markets Insider (Business Insider)",
+          "published_at_as_reported": "Jan 27, 2025",
+          "url": "https://markets.businessinsider.com/news/stocks/nvidia-tech-stocks-deepseek-ai-race-nasdaq-2025-1"
+        },
+        {
+          "article_id": "evt-16-art-03",
+          "title": "DeepSeek sparks AI stock selloff; Nvidia posts record market-cap loss",
+          "outlet": "The Kathmandu Post",
+          "published_at_as_reported": "January 28, 2025",
+          "url": "https://kathmandupost.com/world/2025/01/28/deepseek-sparks-ai-stock-selloff-nvidia-posts-record-market-cap-loss"
+        },
+        {
+          "article_id": "evt-16-art-04",
+          "title": "Nvidia plunges $593 billion as DeepSeek soars, biggest market loss in history",
+          "outlet": "India Today",
+          "published_at_as_reported": "Jan 28, 2025",
+          "url": "https://www.indiatoday.in/business/story/nvidia-us-chipmaker-biggest-market-loss-in-history-deepseek-china-tech-shockwaves-2671112-2025-01-28"
+        },
+        {
+          "article_id": "evt-16-art-05",
+          "title": "NVIDIA Stock Plunges 17% on Chinese AI Breakthrough",
+          "outlet": "IG International (Market analysis portal)",
+          "published_at_as_reported": "28 January 2025",
+          "url": "https://www.ig.com/en/news-and-trade-ideas/why-nvidia-s-share-price-dropped-17--after-deepseek-news-250128"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-17",
+      "title": "Reopening of Notre-Dame Cathedral in Paris (Dec 7–8, 2024)",
+      "articles": [
+        {
+          "article_id": "evt-17-art-01",
+          "title": "Notre Dame rises from the ashes at last: world leaders join embattled Macron for grand reopening",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "7 Dec 2024",
+          "url": "https://www.theguardian.com/world/2024/dec/07/macron-leaders-paris-notre-dame"
+        },
+        {
+          "article_id": "evt-17-art-02",
+          "title": "Notre-Dame de Paris cathedral officially reopens after restoration",
+          "outlet": "China Daily Hong Kong",
+          "published_at_as_reported": "December 7, 2024",
+          "url": "https://www.chinadailyhk.com/hk/article/599657"
+        },
+        {
+          "article_id": "evt-17-art-03",
+          "title": "Paris: Notre Dame Cathedral set to reopen in December 2024",
+          "outlet": "HubCitySPOKES",
+          "published_at_as_reported": "[Not printed in header; copyright 2023]",
+          "url": "https://www.hubcityspokes.com/paris-notre-dame-cathedral-set-reopen-december-2024"
+        },
+        {
+          "article_id": "evt-17-art-04",
+          "title": "Notre-Dame Cathedral in Paris: visitor's guide",
+          "outlet": "Paris je t'aime (Official tourism portal, not a news outlet)",
+          "published_at_as_reported": "28 September 2026 (Updated)",
+          "url": "https://parisjetaime.com/eng/article/notre-dame-the-current-situation-a741"
+        },
+        {
+          "article_id": "evt-17-art-05",
+          "title": "Notre-Dame Cathedral's 2024 Reconstruction Progress Updates",
+          "outlet": "Friends of Notre-Dame de Paris (Restoration charity, not a news outlet)",
+          "published_at_as_reported": "October 5, 2025",
+          "url": "https://www.friendsofnotredamedeparis.org/notre-dame-cathedrals-2024-reconstruction-progress-updates/"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-18",
+      "title": "ICJ Provisional Measures Ruling in South Africa v. Israel (Jan 26, 2024)",
+      "articles": [
+        {
+          "article_id": "evt-18-art-01",
+          "title": "Implications of the ICJ Order (South Africa v. Israel) for Third States",
+          "outlet": "EJIL:Talk! (Academic law blog, not a news outlet)",
+          "published_at_as_reported": "[Not specified in source; comments dated Mar 3, 2024]",
+          "url": "https://www.ejiltalk.org/implications-of-the-icj-order-south-africa-v-israel-for-third-states/"
+        },
+        {
+          "article_id": "evt-18-art-02",
+          "title": "Israel Not Complying with World Court Order in Genocide Case",
+          "outlet": "Human Rights Watch (NGO release, not a news outlet)",
+          "published_at_as_reported": "February 26, 2024",
+          "url": "https://www.hrw.org/news/2024/02/26/israel-not-complying-world-court-order-genocide-case"
+        },
+        {
+          "article_id": "evt-18-art-03",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "Amnesty International Australia (NGO explainer, not a news outlet)",
+          "published_at_as_reported": "8 February 2024",
+          "url": "https://www.amnesty.org.au/israel-opt-update-israel-vs-south-africa-international-court-of-justice-case-explained/"
+        },
+        {
+          "article_id": "evt-18-art-04",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "University of Toronto Jackman Law IHRP (Academic publication, not a news outlet)",
+          "published_at_as_reported": "[Not specified in source]",
+          "url": "https://jackmanlaw.utoronto.ca/ihrp/volume-17-issue-5-0"
+        },
+        {
+          "article_id": "evt-18-art-05",
+          "title": "[Headline not verified in available source text]",
+          "outlet": "The Indian Express",
+          "published_at_as_reported": "[Not specified in source; references Nov 19, 2026 ICJ Rohingya judgment]",
+          "url": "https://indianexpress.com/article/opinion/columns/icj-rohingya-verdict-turning-point-that-may-not-endure-10974108/"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-19",
+      "title": "Death of Former U.S. President Jimmy Carter at Age 100 (Dec 29, 2024)",
+      "articles": [
+        {
+          "article_id": "evt-19-art-01",
+          "title": "Jimmy Carter, longest-lived US president, dies aged 100",
+          "outlet": "The Guardian",
+          "published_at_as_reported": "29 Dec 2024",
+          "url": "https://www.theguardian.com/us-news/2024/dec/29/jimmy-carter-dead-longest-lived-us-president"
+        },
+        {
+          "article_id": "evt-19-art-02",
+          "title": "Jimmy Carter, former president and Nobel Peace Prize winner, dies at age 100",
+          "outlet": "CBS News",
+          "published_at_as_reported": "[Not specified in source]",
+          "url": "https://www.cbsnews.com/news/jimmy-carter-dies-age-100-former-president-nobel-peace-prize-winner/"
+        },
+        {
+          "article_id": "evt-19-art-03",
+          "title": "Jimmy Carter, former U.S. president and peace activist, dies at 100",
+          "outlet": "WFYI",
+          "published_at_as_reported": "December 29, 2024",
+          "url": "https://www.wfyi.org/2024-12-29/jimmy-carter-former-us-president-and-peace-activist-dies-at-100"
+        },
+        {
+          "article_id": "evt-19-art-04",
+          "title": "Jimmy Carter dies at 100: Georgia leaders react to death of former president",
+          "outlet": "FOX 5 Atlanta",
+          "published_at_as_reported": "December 29, 2024",
+          "url": "https://www.fox5atlanta.com/news/jimmy-carter-death-100-president-reactions"
+        },
+        {
+          "article_id": "evt-19-art-05",
+          "title": "Jimmy Carter: Nobel-winning humanitarian and ex-US president dies aged 100",
+          "outlet": "Al Jazeera",
+          "published_at_as_reported": "[Not printed in header; URL indicates 29 Dec 2024]",
+          "url": "https://www.aljazeera.com/news/2024/12/29/former-us-president-jimmy-carter-dies-at-100-obituary"
+        }
+      ]
+    },
+    {
+      "event_id": "evt-20",
+      "title": "South Korean President Yoon Suk Yeol's Martial Law Declaration & Fallout (Dec 3, 2024)",
+      "articles": [
+        {
+          "article_id": "evt-20-art-01",
+          "title": "South Korea's top court overturns charges against ex-prime minister for his role in martial law (full title confirmed via CBC syndication)",
+          "outlet": "AP News",
+          "published_at_as_reported": "[Not printed in header; syndicated Nov 19, 2026]",
+          "url": "https://apnews.com/article/south-korea-han-ducksoo-yoon-martial-law-0ff1cf97bb94f61dde3c010c4faac589"
+        },
+        {
+          "article_id": "evt-20-art-02",
+          "title": "South Korea's top court overturns charges against ex-prime minister for his role in martial law",
+          "outlet": "CBC News",
+          "published_at_as_reported": "Nov 19, 2026",
+          "url": "https://www.cbc.ca/news/world/south-korea-overturns-charges-against-ex-prime-minister-9.7427717"
+        },
+        {
+          "article_id": "evt-20-art-03",
+          "title": "Martial law: Year after South Korea imposed it, where else is it in force?",
+          "outlet": "Al Jazeera",
+          "published_at_as_reported": "3 Dec 2025",
+          "url": "https://www.aljazeera.com/news/2025/12/3/martial-law-year-after-south-korea-imposed-it-where-else-is-it-in-force"
+        },
+        {
+          "article_id": "evt-20-art-04",
+          "title": "[Headline not verified in available source text; Korean-language report]",
+          "outlet": "Yonhap News Agency",
+          "published_at_as_reported": "[Not printed in header; URL ID indicates Nov 25, 2026]",
+          "url": "https://www.yna.co.kr/view/AKR20261125162800004"
+        },
+        {
+          "article_id": "evt-20-art-05",
+          "title": "South Korea President Yoon Indicted for Insurrection Over Martial Law Decree",
+          "outlet": "International Center for Transitional Justice (NGO portal republishing Reuters, not a commercial news outlet)",
+          "published_at_as_reported": "01/26/2025",
+          "url": "https://www.ictj.org/latest-news/south-korea-president-yoon-indicted-insurrection-over-martial-law-decree"
+        }
+      ]
+    }
+  ]
+}

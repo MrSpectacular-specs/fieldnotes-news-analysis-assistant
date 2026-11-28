@@ -1,0 +1,28 @@
+services:
+  fieldnotes:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8000}:8000"
+    environment:
+      PORT: "8000"
+      NEWS_ANALYSIS_DATABASE_URL: sqlite:////data/news_analysis.db
+      REPORT_COST_CAP_USD: ${REPORT_COST_CAP_USD:-0.15}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GROQ_FALLBACK_API_KEY: ${GROQ_FALLBACK_API_KEY:-}
+      GOOGLE_FACTCHECK_API_KEY: ${GOOGLE_FACTCHECK_API_KEY:-}
+    volumes:
+      - fieldnotes-data:/data
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=3)"
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+
+volumes:
+  fieldnotes-data:

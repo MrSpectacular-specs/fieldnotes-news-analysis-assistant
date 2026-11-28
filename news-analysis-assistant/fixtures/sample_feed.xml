@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Civic Wire Municipal Feed</title>
+    <link>https://civicwire.example/</link>
+    <description>Synthetic non-copyrighted municipal reporting feed for offline RSS ingestion tests.</description>
+    <language>en-us</language>
+
+    <item>
+      <title>City Council Approves Regional Transit Funding Package</title>
+      <link>https://civicwire.example/articles/transit-funding</link>
+      <guid isPermaLink="true">https://civicwire.example/articles/transit-funding</guid>
+      <dc:creator>Elena Navarro</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 09:30:00 GMT</pubDate>
+      <description>Brief teaser about the regional transit funding vote.</description>
+    </item>
+
+    <item>
+      <title>Neighborhood Park Maintenance Schedule Released</title>
+      <link>https://civicwire.example/articles/park-budget</link>
+      <guid isPermaLink="true">https://civicwire.example/articles/park-budget</guid>
+      <description>Short summary of upcoming seasonal park repairs.</description>
+    </item>
+
+    <item>
+      <title>Municipal Utility Outlines Substation Upgrade Timeline</title>
+      <link>https://civicwire.example/articles/grid-modernization</link>
+      <guid isPermaLink="true">https://civicwire.example/articles/grid-modernization</guid>
+      <dc:creator>Marcus Lindholm</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 11:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p>The municipal utility published a three-year substation modernization outline on Tuesday detailing transformer replacements across four eastern districts.</p>
+        <p>Utility planners reported that initial engineering assessments will finish by March, while field crews are scheduled to begin feeder upgrades in the autumn window.</p>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Evening Water Main Inspection Notice</title>
+      <link>https://civicwire.example/articles/water-advisory</link>
+      <guid isPermaLink="true">https://civicwire.example/articles/water-advisory</guid>
+      <pubDate>Tue, 24 Nov 2026 12:15:00 GMT</pubDate>
+      <description>Brief notice.</description>
+    </item>
+  </channel>
+</rss>

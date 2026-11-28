@@ -1,0 +1,6 @@
+{
+  "name": "News Analysis Assistant",
+  "description": "News Analysis Assistant project scaffold (Step 0).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

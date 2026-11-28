@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://news-analysis-assistant.local/schemas/golden-set-v1.schema.json",
+  "title": "News Analysis Assistant Optional Golden Set Evaluation",
+  "description": "Machine-readable schema for an optional human-labeled evaluation set: exactly 20 events, 5 articles per event (100 articles total), with human-labeled claims grounded verbatim to indexed article paragraphs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "dataset_name",
+    "human_labeled",
+    "annotators",
+    "events"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "golden-set-v1"
+    },
+    "dataset_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "human_labeled": {
+      "type": "boolean",
+      "const": true,
+      "description": "Must be true for this optional human-labeled evaluation dataset; synthetic or model-invented datasets do not satisfy the evaluation contract."
+    },
+    "created_at": {
+      "type": "string",
+      "description": "Optional ISO-8601 timestamp when the human-labeled dataset was assembled."
+    },
+    "annotators": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Identifiers or names of the human annotators who verified the labels."
+    },
+    "events": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "description": "Exactly 20 distinct news events.",
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    }
+  },
+  "$defs": {
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "title", "articles"],
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": "string"
+        },
+        "articles": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "description": "Exactly 5 articles covering this event.",
+          "items": {
+            "$ref": "#/$defs/article"
+          }
+        }
+      }
+    },
+    "article": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["article_id", "title", "outlet", "labeled_claims"],
+      "anyOf": [
+        { "required": ["paragraphs"] },
+        { "required": ["raw_text"] }
+      ],
+      "properties": {
+        "article_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "outlet": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": ["string", "null"]
+        },
+        "published_at": {
+          "type": ["string", "null"]
+        },
+        "raw_text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Full article text split deterministically with split_paragraphs when explicit paragraphs are omitted."
+        },
+        "paragraphs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Ordered 0-based list of article paragraphs matching stable ingestion paragraph indexes."
+        },
+        "labeled_claims": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/labeled_claim"
+          },
+          "description": "Human-labeled factual claims whose quote must be an exact verbatim substring of the specified paragraph."
+        },
+        "negative_cases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/negative_case"
+          },
+          "description": "Optional adversarial/negative claim cases (altered quote, wrong paragraph index) that must be rejected by the grounding gate."
+        }
+      }
+    },
+    "labeled_claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["paragraph_index", "quote", "claim_text"],
+      "properties": {
+        "paragraph_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "claim_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_flag": {
+          "type": ["string", "null"],
+          "enum": ["sourced", "partially sourced", "unsourced", null]
+        },
+        "annotator": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "negative_case": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["paragraph_index", "quote", "claim_text", "expected_rejection_kind"],
+      "properties": {
+        "paragraph_index": {},
+        "quote": {},
+        "claim_text": {},
+        "expected_rejection_kind": {
+          "type": "string",
+          "enum": [
+            "altered_quote",
+            "wrong_paragraph_index",
+            "out_of_range_paragraph_index",
+            "empty_quote",
+            "missing_claim_text"
+          ]
+        }
+      }
+    }
+  }
+}

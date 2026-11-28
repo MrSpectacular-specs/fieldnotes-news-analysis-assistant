@@ -1,0 +1,46 @@
+"""Database engine, session factory, and Alembic migration runner."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+from alembic import command
+from alembic.config import Config
+from sqlalchemy import Engine, create_engine, event
+from sqlalchemy.orm import Session, sessionmaker
+
+
+def _project_root() -> Path:
+    return Path(__file__).resolve().parents[3]
+
+
+def create_engine_for_url(database_url: str) -> Engine:
+    """Create a SQLAlchemy engine with SQLite foreign-key enforcement."""
+    connect_args: dict[str, object] = {}
+    if database_url.startswith("sqlite"):
+        connect_args["check_same_thread"] = False
+
+    engine = create_engine(database_url, connect_args=connect_args, future=True)
+
+    if database_url.startswith("sqlite"):
+        @event.listens_for(engine, "connect")
+        def _enable_sqlite_foreign_keys(dbapi_connection, _connection_record) -> None:
+            cursor = dbapi_connection.cursor()
+            cursor.execute("PRAGMA foreign_keys=ON")
+            cursor.close()
+
+    return engine
+
+
+def create_session_factory(engine: Engine) -> sessionmaker[Session]:
+    """Build a SQLAlchemy sessionmaker bound to the provided engine."""
+    return sessionmaker(bind=engine, autoflush=False, expire_on_commit=False, class_=Session)
+
+
+def run_migrations(database_url: str) -> None:
+    """Apply Alembic migrations to head without losing existing data."""
+    root = _project_root()
+    alembic_cfg = Config(str(root / "alembic.ini"))
+    alembic_cfg.set_main_option("script_location", str(root / "alembic"))
+    alembic_cfg.set_main_option("sqlalchemy.url", database_url)
+    command.upgrade(alembic_cfg, "head")
