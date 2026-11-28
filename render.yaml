@@ -1,15 +1,14 @@
 services:
   - type: web
-    name: fieldnotes
+    name: fieldnotes-api
     runtime: docker
-    plan: starter
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile.api
+    dockerContext: .
     healthCheckPath: /health
     envVars:
       - key: NEWS_ANALYSIS_DATABASE_URL
-        value: sqlite:////data/news_analysis.db
+        sync: false
       - key: REPORT_COST_CAP_USD
         value: "0.15"
-    disk:
-      name: fieldnotes-data
-      mountPath: /data
-      sizeGB: 1

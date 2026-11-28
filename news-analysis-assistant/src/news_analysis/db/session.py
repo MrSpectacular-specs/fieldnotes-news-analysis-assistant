@@ -14,13 +14,26 @@ def _project_root() -> Path:
     return Path(__file__).resolve().parents[3]
 
 
+def _sqlalchemy_url(database_url: str) -> str:
+    if database_url.startswith("postgres://"):
+        return "postgresql+psycopg://" + database_url.removeprefix("postgres://")
+    if database_url.startswith("postgresql://"):
+        return "postgresql+psycopg://" + database_url.removeprefix("postgresql://")
+    return database_url
+
+
 def create_engine_for_url(database_url: str) -> Engine:
-    """Create a SQLAlchemy engine with SQLite foreign-key enforcement."""
+    """Create an engine for SQLite or PostgreSQL with safe connection checks."""
     connect_args: dict[str, object] = {}
     if database_url.startswith("sqlite"):
         connect_args["check_same_thread"] = False
 
-    engine = create_engine(database_url, connect_args=connect_args, future=True)
+    engine = create_engine(
+        _sqlalchemy_url(database_url),
+        connect_args=connect_args,
+        future=True,
+        pool_pre_ping=True,
+    )
 
     if database_url.startswith("sqlite"):
         @event.listens_for(engine, "connect")
@@ -42,5 +55,7 @@ def run_migrations(database_url: str) -> None:
     root = _project_root()
     alembic_cfg = Config(str(root / "alembic.ini"))
     alembic_cfg.set_main_option("script_location", str(root / "alembic"))
-    alembic_cfg.set_main_option("sqlalchemy.url", database_url)
+    # Alembic stores this value through ConfigParser; escape URL-encoded `%xx`
+    # credentials before interpolation so hosted database URLs remain valid.
+    alembic_cfg.set_main_option("sqlalchemy.url", _sqlalchemy_url(database_url).replace("%", "%%"))
     command.upgrade(alembic_cfg, "head")

@@ -9,6 +9,7 @@ from time import perf_counter
 
 import httpx
 from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, Response, UploadFile, status
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse as StaticFileResponse
 from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse, Response as FileResponse
 from sqlalchemy import select
@@ -466,6 +467,19 @@ def create_app(
         engine.dispose()
 
     app = FastAPI(title="News Analysis Assistant", version="0.1.0", lifespan=lifespan)
+    allowed_origins = [
+        origin.strip().rstrip("/")
+        for origin in app_settings.cors_allowed_origins.split(",")
+        if origin.strip()
+    ]
+    if allowed_origins:
+        app.add_middleware(
+            CORSMiddleware,
+            allow_origins=allowed_origins,
+            allow_credentials=False,
+            allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+            allow_headers=["Content-Type", "Accept"],
+        )
     app.state.settings = app_settings
     app.state.model_config = model_config
     app.state.embedding_config = embedding_config

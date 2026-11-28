@@ -51,6 +51,7 @@ class Settings(BaseSettings):
     )
 
     database_url: str = f"sqlite:///{_default_project_root() / 'news_analysis.db'}"
+    cors_allowed_origins: str = Field(default="", validation_alias="CORS_ALLOWED_ORIGINS")
     models_config_path: Path = _default_project_root() / "config" / "models.yaml"
     frontend_dist_dir: Path | None = Field(default=None, validation_alias="FRONTEND_DIST_DIR")
     http_timeout_seconds: float = 15.0

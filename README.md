@@ -41,26 +41,13 @@ docker compose up --build -d
 
 Open [http://localhost:8000](http://localhost:8000). Check [http://localhost:8000/health](http://localhost:8000/health). SQLite data is stored in the named `fieldnotes-data` volume mounted at `/data` and survives container replacement. Back up that volume before deleting it or moving hosts. To stop the app while keeping data, run `docker compose down` (do not add `-v`).
 
-### Deploy on a Docker-capable host
+### Split deployment: Vercel frontend + Render API
 
-Build and deploy the repository's Docker image. Configure these environment variables in the host dashboard:
+The frontend is a Vite static site configured by `vercel.json`. In Vercel, import this repository with the project root set to `.`, build command `npm run build`, and output directory `dist`. Set `VITE_API_BASE_URL` to the deployed Render API origin, for example `https://fieldnotes-api.onrender.com`, then redeploy. This value is public frontend configuration, not a secret.
 
-| Variable | Required | Purpose |
-| --- | --- | --- |
-| `GROQ_API_KEY` | For live model calls | Primary Groq key |
-| `GROQ_FALLBACK_API_KEY` | Optional | Fallback Groq key; blank uses the primary key |
-| `GOOGLE_FACTCHECK_API_KEY` | Optional | Enables on-demand fact-check lookups |
-| `REPORT_COST_CAP_USD` | Optional | Per-report cost cap; defaults to `0.15` |
-| `NEWS_ANALYSIS_DATABASE_URL` | For durable storage | Point SQLite to a persistent mounted volume, e.g. `sqlite:////data/news_analysis.db` |
-| `FRONTEND_DIST_DIR` | Set by the image | Built frontend path; do not override unless relocating the build output |
+The backend uses `Dockerfile.api` and `render.yaml`. The Render Blueprint defines a free Docker web service in Singapore. It expects `NEWS_ANALYSIS_DATABASE_URL` at service creation; use a PostgreSQL URL from Neon so article data survives API restarts. Add the exact Vercel production origin to the Render service's `CORS_ALLOWED_ORIGINS` setting after Vercel assigns its domain. Keep `GROQ_API_KEY`, `GROQ_FALLBACK_API_KEY`, and `GOOGLE_FACTCHECK_API_KEY` in the Render service environment only; never commit them or put them in Vercel.
 
-Mount a persistent volume at `/data` and retain it across deploys. The application applies Alembic migrations during startup; take a database backup before deploying schema-changing releases. Do not put provider keys in the image, source files, or `VITE_*` frontend variables. The image listens on `PORT` and serves the UI, API, and health route from the same origin.
-
-After deploy, verify `/health`, then open the site and confirm the workspace reports the API as connected. The deployment image does not include local `.env` files or the development SQLite database.
-
-### Deploy on Render
-
-The root `render.yaml` defines one Docker web service that serves both the React frontend and FastAPI backend, plus a 1 GB persistent disk for SQLite. In Render, create a Blueprint from this repository and review the paid service and disk charges before confirming. Connect only this repository if Render asks for GitHub access. After creation, set `GROQ_API_KEY` in the Render service environment; `GROQ_FALLBACK_API_KEY` and `GOOGLE_FACTCHECK_API_KEY` are optional. Enter keys in Render's dashboard only, never in this file or GitHub. Check the deployment at `/health` and then open the service URL.
+Render's free web service sleeps after 15 minutes without traffic and may take about a minute to wake. Its filesystem is ephemeral, so the backend is configured to use PostgreSQL rather than local SQLite. Render describes its free service tier as suitable for testing and hobby projects, not production. Neon Free currently includes 1 GB storage and 100 compute-unit hours per project per month; monitor usage and data size. The deployment applies Alembic migrations at startup. Verify the API at `/health`, then confirm the Vercel site reports the API as connected.
 
 ## Current workflow
 
