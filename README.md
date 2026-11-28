@@ -58,6 +58,10 @@ Mount a persistent volume at `/data` and retain it across deploys. The applicati
 
 After deploy, verify `/health`, then open the site and confirm the workspace reports the API as connected. The deployment image does not include local `.env` files or the development SQLite database.
 
+### Deploy on Render
+
+The root `render.yaml` defines one Docker web service that serves both the React frontend and FastAPI backend, plus a 1 GB persistent disk for SQLite. In Render, create a Blueprint from this repository and review the paid service and disk charges before confirming. Connect only this repository if Render asks for GitHub access. After creation, set `GROQ_API_KEY` in the Render service environment; `GROQ_FALLBACK_API_KEY` and `GOOGLE_FACTCHECK_API_KEY` are optional. Enter keys in Render's dashboard only, never in this file or GitHub. Check the deployment at `/health` and then open the service URL.
+
 ## Current workflow
 
 - Ingest articles by URL, pasted text, PDF, or RSS.

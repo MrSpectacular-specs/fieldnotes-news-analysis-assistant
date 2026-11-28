@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: fieldnotes
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: NEWS_ANALYSIS_DATABASE_URL
+        value: sqlite:////data/news_analysis.db
+      - key: REPORT_COST_CAP_USD
+        value: "0.15"
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_FALLBACK_API_KEY
+        sync: false
+      - key: GOOGLE_FACTCHECK_API_KEY
+        sync: false
+    disk:
+      name: fieldnotes-data
+      mountPath: /data
+      sizeGB: 1
