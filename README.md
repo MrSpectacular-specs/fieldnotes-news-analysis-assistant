@@ -41,13 +41,11 @@ docker compose up --build -d
 
 Open [http://localhost:8000](http://localhost:8000). Check [http://localhost:8000/health](http://localhost:8000/health). SQLite data is stored in the named `fieldnotes-data` volume mounted at `/data` and survives container replacement. Back up that volume before deleting it or moving hosts. To stop the app while keeping data, run `docker compose down` (do not add `-v`).
 
-### Split deployment: Vercel frontend + Render API
+### Free full-stack deployment on Render
 
-The frontend is a Vite static site configured by `vercel.json`. In Vercel, import this repository with the project root set to `.`, build command `npm run build`, and output directory `dist`. Set `VITE_API_BASE_URL` to the deployed Render API origin, for example `https://fieldnotes-api.onrender.com`, then redeploy. This value is public frontend configuration, not a secret.
+The root `Dockerfile` builds the Vite frontend and serves it with the FastAPI backend from one Render web service and one URL. The `render.yaml` Blueprint configures the free Docker service in Singapore. Create a Blueprint from this repository in Render, choose the Free plan, and provide `NEWS_ANALYSIS_DATABASE_URL` using a PostgreSQL connection string from Neon. This keeps article data outside Render's temporary container filesystem. The app applies Alembic migrations at startup.
 
-The backend uses `Dockerfile.api` and `render.yaml`. The Render Blueprint defines a free Docker web service in Singapore. It expects `NEWS_ANALYSIS_DATABASE_URL` at service creation; use a PostgreSQL URL from Neon so article data survives API restarts. Add the exact Vercel production origin to the Render service's `CORS_ALLOWED_ORIGINS` setting after Vercel assigns its domain. Keep `GROQ_API_KEY`, `GROQ_FALLBACK_API_KEY`, and `GOOGLE_FACTCHECK_API_KEY` in the Render service environment only; never commit them or put them in Vercel.
-
-Render's free web service sleeps after 15 minutes without traffic and may take about a minute to wake. Its filesystem is ephemeral, so the backend is configured to use PostgreSQL rather than local SQLite. Render describes its free service tier as suitable for testing and hobby projects, not production. Neon Free currently includes 1 GB storage and 100 compute-unit hours per project per month; monitor usage and data size. The deployment applies Alembic migrations at startup. Verify the API at `/health`, then confirm the Vercel site reports the API as connected.
+Render's free service sleeps after 15 minutes without traffic and can take about a minute to wake; Render says free services are for testing and hobby projects, not production. Neon Free currently provides 1 GB storage and 100 compute-unit hours per project each month. Monitor those limits. Add `GROQ_API_KEY`, `GROQ_FALLBACK_API_KEY`, and optionally `GOOGLE_FACTCHECK_API_KEY` in Render's environment settings after deployment. Never put these keys in GitHub or the image. The hosting tiers are free within their limits; model-provider usage is separate.
 
 ## Current workflow
 

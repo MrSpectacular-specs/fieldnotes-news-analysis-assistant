@@ -1,10 +1,10 @@
 services:
   - type: web
-    name: fieldnotes-api
+    name: fieldnotes
     runtime: docker
     plan: free
     region: singapore
-    dockerfilePath: ./Dockerfile.api
+    dockerfilePath: ./Dockerfile
     dockerContext: .
     healthCheckPath: /health
     envVars:
